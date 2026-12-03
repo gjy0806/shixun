@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小迪在江苏省无锡技师培训学院的培训成果daily</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="aurora a1"></div>
+<div class="aurora a2"></div>
+<div class="aurora a3"></div>
+<div class="loadbar" id="loadbar"></div>
+<canvas id="fx"></canvas>
+<div class="fx-scan"></div>
+<div class="fx-glow"></div>
+
+<!-- ================= 顶部导航 ================= -->
+<header class="topbar">
+  <div class="inner">
+    <div class="brand">
+      <span class="dot"></span>
+      <div>
+        <div class="name">小迪在江苏省无锡技师培训学院的培训成果daily</div>
+      </div>
+    </div>
+    <nav class="navlinks">
+      <a href="#home" class="on">首页</a>
+      <a href="#sql">SQL Server</a>
+      <a href="#python">Python</a>
+      <a href="#html">HTML</a>
+      <a href="#css">CSS</a>
+      <a href="#life">无锡研学</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+<!-- ==================== 首页 ==================== -->
+<section id="view-home" class="view on">
+  <div class="hero">
+    <div class="kicker">Software Technology / 2026</div>
+    <h1>一个多月，<em>四门技术</em><br>从数据库到网页样式</h1>
+    <p class="lead">
+      我是小迪，来自新疆伊犁技师学院，在江苏省无锡技师学院完成了一个多月的软件技术培训。
+      这个站点把四门课的知识点、我写过的代码，以及在无锡的研学记录，放在了一起。
+    </p>
+    <div class="chips">
+      <span class="chip">🗄️ SQL Server</span>
+      <span class="chip">🐍 Python</span>
+      <span class="chip">🌐 HTML</span>
+      <span class="chip">🎨 CSS</span>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">40+</div><div class="lab">培训天数</div></div>
+      <div class="stat"><div class="num">04</div><div class="lab">核心技术</div></div>
+      <div class="stat"><div class="num">12</div><div class="lab">研学照片</div></div>
+      <div class="stat"><div class="num">30+</div><div class="lab">代码练习</div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>四门课程</h2><span class="hint">点击进入详细讲解</span></div>
+    <div class="grid g2">
+      <a class="course" href="#sql">
+        <div class="top" style="background:linear-gradient(90deg,#22d3ee,#0891b2)"></div>
+        <div class="body">
+          <div class="ico">🗄️</div>
+          <h3>SQL Server 数据库</h3>
+          <p>建库建表、增删改查、条件筛选、分组统计，用 T-SQL 把数据管起来。</p>
+          <span class="go"><span>进入学习</span> →</span>
+        </div>
+      </a>
+      <a class="course" href="#python">
+        <div class="top" style="background:linear-gradient(90deg,#fbbf24,#f59e0b)"></div>
+        <div class="body">
+          <div class="ico">🐍</div>
+          <h3>Python 编程</h3>
+          <p>变量与类型、条件判断、循环、列表字典、函数封装，零基础也能上手。</p>
+          <span class="go"><span>进入学习</span> →</span>
+        </div>
+      </a>
+      <a class="course" href="#html">
+        <div class="top" style="background:linear-gradient(90deg,#f97316,#ef4444)"></div>
+        <div class="body">
+          <div class="ico">🌐</div>
+          <h3>HTML 网页结构</h3>
+          <p>文档骨架、常用标签、表格表单、图片视频，决定网页里“有什么”。</p>
+          <span class="go"><span>进入学习</span> →</span>
+        </div>
+      </a>
+      <a class="course" href="#css">
+        <div class="top" style="background:linear-gradient(90deg,#8b5cf6,#6366f1)"></div>
+        <div class="body">
+          <div class="ico">🎨</div>
+          <h3>CSS 页面样式</h3>
+          <p>选择器、盒模型、Flex 与 Grid 布局、响应式适配，决定网页“好不好看”。</p>
+          <span class="go"><span>进入学习</span> →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>学习进度</h2><span class="hint">自评掌握程度</span></div>
+    <div class="panel">
+      <div class="skill"><div class="row"><span>SQL Server · 建表与增删改查</span><span>75%</span></div><div class="track"><div class="fill" style="width:75%"></div></div></div>
+      <div class="skill"><div class="row"><span>Python · 语法与流程控制</span><span>70%</span></div><div class="track"><div class="fill" style="width:70%"></div></div></div>
+      <div class="skill"><div class="row"><span>HTML · 标签与页面结构</span><span>80%</span></div><div class="track"><div class="fill" style="width:80%"></div></div></div>
+      <div class="skill"><div class="row"><span>CSS · 盒模型与布局</span><span>65%</span></div><div class="track"><div class="fill" style="width:65%"></div></div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>研学瞬间</h2><span class="hint">自动轮播 · 点击画面可放大</span></div>
+    <div class="carousel" data-interval="2000">
+      <div class="slides">
+        <div class="slide ph01" aria-label="寄畅园门前合影"><div class="cap">寄畅园门前 · 班级合影</div></div>
+        <div class="slide ph06" aria-label="惠山泥人手工体验"><div class="cap">惠山泥人 · 手工体验</div></div>
+        <div class="slide ph07" aria-label="园中亭台与龙光塔"><div class="cap">园中亭台 · 远眺龙光塔</div></div>
+      </div>
+      <button class="cbtn prev" type="button" aria-label="上一张">&#8249;</button>
+      <button class="cbtn next" type="button" aria-label="下一张">&#8250;</button>
+      <div class="dots"></div>
+      <div class="count"><span class="now">01</span> / 03</div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SQL Server ==================== -->
+<section id="view-sql" class="view">
+  <div class="pagehead">
+    <div class="badge">01 / DATABASE</div>
+    <h1>SQL Server 数据库</h1>
+    <p>微软的关系型数据库管理系统。数据按「库 → 表 → 行 → 列」组织，用 T-SQL 语句完成存储、查询与统计。</p>
+    <div class="deco">SQL</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>核心概念</h2></div>
+    <div class="grid g3">
+      <div class="kw-card"><h3>数据库 Database</h3><p>存放数据的仓库，一个实例里可以有多个库，比如学生管理库、教务库。</p></div>
+      <div class="kw-card"><h3>表 Table</h3><p>由行和列组成的二维结构，一张表只存一类信息。</p></div>
+      <div class="kw-card"><h3>行 Row</h3><p>又称记录，一行就是一条完整的数据，比如一名学生的信息。</p></div>
+      <div class="kw-card"><h3>列 Column</h3><p>又称字段，一列是一种属性，比如学号、姓名、成绩。</p></div>
+      <div class="kw-card"><h3>主键 Primary Key</h3><p>唯一标识一条记录的字段，不能重复、不能为空，比如学号。</p></div>
+      <div class="kw-card"><h3>外键 Foreign Key</h3><p>指向另一张表主键的字段，用来建立表与表之间的关联。</p></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>建库与建表</h2></div>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>create.sql</span></div>
+      <pre><span class="c">-- 1. 新建数据库</span>
+<span class="k">CREATE DATABASE</span> 学生管理库;
+<span class="k">USE</span> 学生管理库;
+
+<span class="c">-- 2. 新建学生表</span>
+<span class="k">CREATE TABLE</span> 学生表 (
+    学号   <span class="k">VARCHAR</span>(<span class="s">10</span>)  <span class="k">PRIMARY KEY</span>,   <span class="c">-- 主键，唯一</span>
+    姓名   <span class="k">NVARCHAR</span>(<span class="s">20</span>) <span class="k">NOT NULL</span>,       <span class="c">-- 不能为空</span>
+    班级   <span class="k">NVARCHAR</span>(<span class="s">20</span>),
+    成绩   <span class="k">INT</span> <span class="k">DEFAULT</span> <span class="s">0</span>             <span class="c">-- 默认值 0</span>
+);</pre>
+    </div>
+    <div class="note tip">常用数据类型：整型用 <b>INT</b>，小数用 <b>DECIMAL(5,2)</b>，短文本用 <b>VARCHAR</b>，含中文的用 <b>NVARCHAR</b>，日期用 <b>DATE / DATETIME</b>。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>增删改查四件套</h2><span class="hint">最常考、最常用</span></div>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>crud.sql</span></div>
+      <pre><span class="c">-- 查：查询成绩及格的学生，按成绩从高到低</span>
+<span class="k">SELECT</span> 学号, 姓名, 成绩 <span class="k">FROM</span> 学生表
+<span class="k">WHERE</span> 成绩 &gt;= <span class="s">60</span>
+<span class="k">ORDER BY</span> 成绩 <span class="k">DESC</span>;
+
+<span class="c">-- 增：插入一条记录</span>
+<span class="k">INSERT INTO</span> 学生表(学号, 姓名, 班级, 成绩)
+<span class="k">VALUES</span> (<span class="s">'A001'</span>, <span class="s">'小迪'</span>, <span class="s">'软件1班'</span>, <span class="s">92</span>);
+
+<span class="c">-- 改：把某条记录的成绩改成 95</span>
+<span class="k">UPDATE</span> 学生表 <span class="k">SET</span> 成绩 = <span class="s">95</span>
+<span class="k">WHERE</span> 学号 = <span class="s">'A001'</span>;
+
+<span class="c">-- 删：删除指定学号的学生</span>
+<span class="k">DELETE FROM</span> 学生表
+<span class="k">WHERE</span> 学号 = <span class="s">'A002'</span>;</pre>
+    </div>
+    <div class="note warn">UPDATE 和 DELETE <b>必须写 WHERE</b>。少了条件，会把整张表的数据全部改掉或删光，这是数据库课上最常见的翻车点。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>条件筛选与聚合统计</h2></div>
+    <table class="tbl">
+      <tr><th>运算符</th><th>含义</th><th>例子</th></tr>
+      <tr><td><code>=</code> <code>&lt;&gt;</code></td><td>等于 / 不等于</td><td><code>WHERE 班级 = '软件1班'</code></td></tr>
+      <tr><td><code>&gt;</code> <code>&lt;</code> <code>&gt;=</code></td><td>大于 / 小于 / 大于等于</td><td><code>WHERE 成绩 &gt;= 60</code></td></tr>
+      <tr><td><code>BETWEEN</code></td><td>在某个区间内</td><td><code>WHERE 成绩 BETWEEN 60 AND 80</code></td></tr>
+      <tr><td><code>LIKE</code></td><td>模糊匹配，% 代表任意字符</td><td><code>WHERE 姓名 LIKE '小%'</code></td></tr>
+      <tr><td><code>IN</code></td><td>在某个集合里</td><td><code>WHERE 班级 IN ('软件1班','软件2班')</code></td></tr>
+    </table>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>group.sql</span></div>
+      <pre><span class="c">-- 整体统计：人数、平均分、最高分、最低分</span>
+<span class="k">SELECT</span> <span class="f">COUNT</span>(*) <span class="k">AS</span> 人数,
+       <span class="f">AVG</span>(成绩) <span class="k">AS</span> 平均分,
+       <span class="f">MAX</span>(成绩) <span class="k">AS</span> 最高分,
+       <span class="f">MIN</span>(成绩) <span class="k">AS</span> 最低分
+<span class="k">FROM</span> 学生表;
+
+<span class="c">-- 按班级分组，统计每班人数和平均分</span>
+<span class="k">SELECT</span> 班级, <span class="f">COUNT</span>(*) <span class="k">AS</span> 人数, <span class="f">AVG</span>(成绩) <span class="k">AS</span> 平均分
+<span class="k">FROM</span> 学生表
+<span class="k">GROUP BY</span> 班级
+<span class="k">HAVING</span> <span class="f">COUNT</span>(*) &gt; <span class="s">5</span>;   <span class="c">-- 只留人数超过 5 的班</span></pre>
+    </div>
+    <div class="note"><b>WHERE 和 HAVING 的区别：</b>WHERE 在分组前筛选原始行，HAVING 在分组后筛选统计结果。记住 GROUP BY 的写法：「先 GROUP BY，再 HAVING」。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>本章小结</h2></div>
+    <div class="panel">
+      <ul class="list">
+        <li>数据层次：<b>库 → 表 → 行 → 列</b>，主键保证唯一，外键建立关联。</li>
+        <li>四大操作：<b>SELECT 查、INSERT 增、UPDATE 改、DELETE 删</b>。</li>
+        <li>条件用 <b>WHERE</b>，排序用 <b>ORDER BY</b>，分组用 <b>GROUP BY</b>，分组后筛选用 <b>HAVING</b>。</li>
+        <li>改和删之前先想清楚条件，能先 SELECT 看一眼结果再动手最稳。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== Python ==================== -->
+<section id="view-python" class="view">
+  <div class="pagehead">
+    <div class="badge">02 / PROGRAMMING</div>
+    <h1>Python 编程</h1>
+    <p>语法接近自然语言，靠缩进划分代码块。适合零基础入门，也是数据分析、自动化办公、后端开发的主力语言。</p>
+    <div class="deco">PY</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>变量与数据类型</h2></div>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>basic.py</span></div>
+      <pre><span class="c"># 变量不用声明类型，直接赋值</span>
+name  = <span class="s">"小迪"</span>        <span class="c"># 字符串 str</span>
+age   = <span class="s">19</span>            <span class="c"># 整数 int</span>
+score = <span class="s">92.5</span>          <span class="c"># 小数 float</span>
+passed = <span class="k">True</span>         <span class="c"># 布尔 bool</span>
+
+<span class="f">print</span>(name, age, score, passed)
+<span class="f">print</span>(<span class="f">type</span>(age))        <span class="c"># 查看类型：&lt;class 'int'&gt;</span></pre>
+    </div>
+    <table class="tbl">
+      <tr><th>类型</th><th>写法</th><th>说明</th></tr>
+      <tr><td>int 整数</td><td><code>100</code></td><td>没有小数点</td></tr>
+      <tr><td>float 小数</td><td><code>3.14</code></td><td>带小数点</td></tr>
+      <tr><td>str 字符串</td><td><code>"小迪"</code></td><td>用引号包住，单双引号都行</td></tr>
+      <tr><td>bool 布尔</td><td><code>True / False</code></td><td>首字母大写</td></tr>
+      <tr><td>list 列表</td><td><code>[1, 2, 3]</code></td><td>方括号，有序可改</td></tr>
+      <tr><td>dict 字典</td><td><code>{"name": "小迪"}</code></td><td>花括号，键值对</td></tr>
+    </table>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>条件判断</h2></div>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>if.py</span></div>
+      <pre>score = <span class="s">85</span>
+
+<span class="k">if</span> score &gt;= <span class="s">90</span>:
+    <span class="f">print</span>(<span class="s">"优秀"</span>)
+<span class="k">elif</span> score &gt;= <span class="s">60</span>:
+    <span class="f">print</span>(<span class="s">"及格"</span>)
+<span class="k">else</span>:
+    <span class="f">print</span>(<span class="s">"不及格"</span>)</pre>
+    </div>
+    <div class="note warn">Python 用<b>冒号加缩进</b>表示代码块，一行缩进通常是 4 个空格。缩进错了程序直接报错 <code>IndentationError</code>，这是新手最常踩的坑。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>循环</h2></div>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>loop.py</span></div>
+      <pre><span class="c"># for 循环：已知次数或要遍历一组数据时用</span>
+total = <span class="s">0</span>
+<span class="k">for</span> i <span class="k">in</span> <span class="f">range</span>(<span class="s">1</span>, <span class="s">11</span>):      <span class="c"># 1 到 10，不含 11</span>
+    total += i
+<span class="f">print</span>(<span class="s">"1到10的和："</span>, total)
+
+<span class="c"># 遍历列表</span>
+fruits = [<span class="s">"苹果"</span>, <span class="s">"香蕉"</span>, <span class="s">"橙子"</span>]
+<span class="k">for</span> f <span class="k">in</span> fruits:
+    <span class="f">print</span>(f)
+
+<span class="c"># while 循环：条件成立就一直转</span>
+n = <span class="s">1</span>
+<span class="k">while</span> n &lt;= <span class="s">5</span>:
+    <span class="f">print</span>(<span class="s">"第"</span>, n, <span class="s">"次"</span>)
+    n += <span class="s">1</span></pre>
+    </div>
+    <div class="note"><b>range(a, b)</b> 是「含头不含尾」：range(1, 11) 生成 1 到 10。忘记给 while 里的计数器加一，会变成死循环。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>列表与字典</h2></div>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>data.py</span></div>
+      <pre><span class="c"># 列表：有序，用下标取值，下标从 0 开始</span>
+scores = [<span class="s">88</span>, <span class="s">92</span>, <span class="s">75</span>, <span class="s">60</span>]
+<span class="f">print</span>(scores[<span class="s">0</span>])      <span class="c"># 第一个：88</span>
+<span class="f">print</span>(scores[-<span class="s">1</span>])     <span class="c"># 最后一个：60</span>
+scores.<span class="f">append</span>(<span class="s">98</span>)     <span class="c"># 末尾追加</span>
+<span class="f">print</span>(<span class="f">len</span>(scores))     <span class="c"># 长度</span>
+<span class="f">print</span>(<span class="f">sum</span>(scores) / <span class="f">len</span>(scores))  <span class="c"># 平均分</span>
+
+<span class="c"># 字典：键值对，按键取值</span>
+student = {<span class="s">"姓名"</span>: <span class="s">"小迪"</span>, <span class="s">"成绩"</span>: <span class="s">92</span>, <span class="s">"班级"</span>: <span class="s">"软件1班"</span>}
+<span class="f">print</span>(student[<span class="s">"姓名"</span>])
+student[<span class="s">"成绩"</span>] = <span class="s">95</span>          <span class="c"># 修改</span>
+<span class="k">for</span> k, v <span class="k">in</span> student.<span class="f">items</span>():
+    <span class="f">print</span>(k, <span class="s">"="</span>, v)</pre>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>函数与输入输出</h2></div>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>func.py</span></div>
+      <pre><span class="c"># 定义函数：def 函数名(参数):</span>
+<span class="k">def</span> <span class="f">avg</span>(a, b, c):
+    <span class="s">"""三个数的平均分"""</span>
+    <span class="k">return</span> (a + b + c) / <span class="s">3</span>
+
+<span class="f">print</span>(<span class="f">avg</span>(<span class="s">88</span>, <span class="s">92</span>, <span class="s">75</span>))
+
+<span class="c"># 输入：input() 拿到的是字符串，要算数得转成 int</span>
+age = <span class="f">input</span>(<span class="s">"请输入你的年龄："</span>)
+age = <span class="f">int</span>(age)
+<span class="k">if</span> age &gt;= <span class="s">18</span>:
+    <span class="f">print</span>(<span class="s">"已成年"</span>)</pre>
+    </div>
+    <div class="note tip">常用字符串转数字：<b>int("19")</b> 转整数，<b>float("92.5")</b> 转小数；反过来 <b>str(19)</b> 转字符串，拼接时经常要用。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>本章小结</h2></div>
+    <div class="panel">
+      <ul class="list">
+        <li>缩进即语法，冒号后面必须换行缩进。</li>
+        <li>程序结构：顺序 → 判断 → 循环 → 函数封装，一层层往上叠。</li>
+        <li>列表存一组同类数据，字典存「属性: 值」。</li>
+        <li>函数把重复代码打包，传入参数、用 return 送回结果。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== HTML ==================== -->
+<section id="view-html" class="view">
+  <div class="pagehead">
+    <div class="badge">03 / STRUCTURE</div>
+    <h1>HTML 网页结构</h1>
+    <p>超文本标记语言，用一个个标签描述页面上「有什么」：标题、段落、图片、链接、表格、表单。它是网页的骨架。</p>
+    <div class="deco">&lt;/&gt;</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>网页的基本骨架</h2></div>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>index.html</span></div>
+      <pre><span class="k">&lt;!DOCTYPE html&gt;</span>                    <span class="c">&lt;!-- 声明这是 HTML5 --&gt;</span>
+<span class="k">&lt;html</span> <span class="f">lang</span>=<span class="s">"zh-CN"</span><span class="k">&gt;</span>
+<span class="k">&lt;head&gt;</span>
+    <span class="k">&lt;meta</span> <span class="f">charset</span>=<span class="s">"UTF-8"</span><span class="k">&gt;</span>          <span class="c">&lt;!-- 编码，中文不乱码 --&gt;</span>
+    <span class="k">&lt;title&gt;</span>我的第一个网页<span class="k">&lt;/title&gt;</span>    <span class="c">&lt;!-- 浏览器标签页标题 --&gt;</span>
+<span class="k">&lt;/head&gt;</span>
+<span class="k">&lt;body&gt;</span>
+    <span class="k">&lt;h1&gt;</span>你好，无锡<span class="k">&lt;/h1&gt;</span>
+    <span class="k">&lt;p&gt;</span>这里是页面上能看到的内容。<span class="k">&lt;/p&gt;</span>
+<span class="k">&lt;/body&gt;</span>
+<span class="k">&lt;/html&gt;</span></pre>
+    </div>
+    <div class="note">head 里放「给浏览器看的信息」（标题、编码、样式），body 里放「给用户看的内容」。两者不能混着放。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>常用标签</h2></div>
+    <table class="tbl">
+      <tr><th>标签</th><th>作用</th><th>写法要点</th></tr>
+      <tr><td><code>h1 ~ h6</code></td><td>六级标题</td><td>h1 最大，一页通常只用一个 h1</td></tr>
+      <tr><td><code>p</code></td><td>段落</td><td>上下自动留白</td></tr>
+      <tr><td><code>a</code></td><td>超链接</td><td><code>href</code> 写跳转地址</td></tr>
+      <tr><td><code>img</code></td><td>图片</td><td><code>src</code> 写路径，<code>alt</code> 写替代文字</td></tr>
+      <tr><td><code>ul / ol / li</code></td><td>无序 / 有序列表</td><td>li 写在 ul 或 ol 里面</td></tr>
+      <tr><td><code>table / tr / td / th</code></td><td>表格</td><td>td 是单元格，th 是表头格</td></tr>
+      <tr><td><code>div / span</code></td><td>区块 / 行内容器</td><td>div 独占一行，span 不换行</td></tr>
+      <tr><td><code>video / source</code></td><td>视频</td><td><code>controls</code> 显示播放条</td></tr>
+    </table>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>表格、图片与视频</h2></div>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>table.html</span></div>
+      <pre><span class="k">&lt;table</span> <span class="f">border</span>=<span class="s">"1"</span><span class="k">&gt;</span>
+    <span class="k">&lt;tr&gt;</span>                                  <span class="c">&lt;!-- 一行 --&gt;</span>
+        <span class="k">&lt;th&gt;</span>姓名<span class="k">&lt;/th&gt;</span>
+        <span class="k">&lt;th&gt;</span>成绩<span class="k">&lt;/th&gt;</span>
+    <span class="k">&lt;/tr&gt;</span>
+    <span class="k">&lt;tr&gt;</span>
+        <span class="k">&lt;td&gt;</span>小迪<span class="k">&lt;/td&gt;</span>
+        <span class="k">&lt;td&gt;</span>92<span class="k">&lt;/td&gt;</span>
+    <span class="k">&lt;/tr&gt;</span>
+<span class="k">&lt;/table&gt;</span>
+
+<span class="k">&lt;img</span> <span class="f">src</span>=<span class="s">"assets/photos/01.jpg"</span> <span class="f">alt</span>=<span class="s">"合影"</span><span class="k">&gt;</span>
+
+<span class="k">&lt;video</span> <span class="f">controls</span> <span class="f">width</span>=<span class="s">"600"</span><span class="k">&gt;</span>
+    <span class="k">&lt;source</span> <span class="f">src</span>=<span class="s">"assets/videos/01.mp4"</span> <span class="f">type</span>=<span class="s">"video/mp4"</span><span class="k">&gt;</span>
+<span class="k">&lt;/video&gt;</span></pre>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>表单：收集用户输入</h2></div>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>form.html</span></div>
+      <pre><span class="k">&lt;form</span> <span class="f">action</span>=<span class="s">"save.asp"</span> <span class="f">method</span>=<span class="s">"post"</span><span class="k">&gt;</span>
+    <span class="k">&lt;label&gt;</span>姓名：<span class="k">&lt;input</span> <span class="f">type</span>=<span class="s">"text"</span> <span class="f">name</span>=<span class="s">"name"</span><span class="k">&gt;&lt;/label&gt;</span>
+    <span class="k">&lt;label&gt;</span>密码：<span class="k">&lt;input</span> <span class="f">type</span>=<span class="s">"password"</span> <span class="f">name</span>=<span class="s">"pwd"</span><span class="k">&gt;&lt;/label&gt;</span>
+    <span class="k">&lt;label&gt;</span>性别：
+        <span class="k">&lt;input</span> <span class="f">type</span>=<span class="s">"radio"</span> <span class="f">name</span>=<span class="s">"sex"</span> <span class="f">value</span>=<span class="s">"男"</span><span class="k">&gt;</span>男
+        <span class="k">&lt;input</span> <span class="f">type</span>=<span class="s">"radio"</span> <span class="f">name</span>=<span class="s">"sex"</span> <span class="f">value</span>=<span class="s">"女"</span><span class="k">&gt;</span>女
+    <span class="k">&lt;/label&gt;</span>
+    <span class="k">&lt;input</span> <span class="f">type</span>=<span class="s">"submit"</span> <span class="f">value</span>=<span class="s">"提交"</span><span class="k">&gt;</span>
+<span class="k">&lt;/form&gt;</span></pre>
+    </div>
+    <div class="note tip">同名的一组单选按钮，<b>name 必须写成一样</b>，这样它们才能互斥：选中一个，另一个自动取消。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>本章小结</h2></div>
+    <div class="panel">
+      <ul class="list">
+        <li>标签基本成对：<b>&lt;标签&gt;内容&lt;/标签&gt;</b>，少数单标签如 img、input 不用闭合。</li>
+        <li>属性写在开标签里，格式是 <b>属性名="值"</b>。</li>
+        <li>HTML 只管结构，颜色、字体、排版交给 CSS。</li>
+        <li>结构要分层：header、nav、section、footer 这类语义标签让代码更好读。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CSS ==================== -->
+<section id="view-css" class="view">
+  <div class="pagehead">
+    <div class="badge">04 / STYLE</div>
+    <h1>CSS 页面样式</h1>
+    <p>层叠样式表，负责网页的外观：颜色、字体、间距、布局、动画。同一份 HTML，换一套 CSS 就是完全不同的样子。</p>
+    <div class="deco">CSS</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>三种引入方式</h2></div>
+    <div class="grid g3">
+      <div class="kw-card"><h3>行内样式</h3><p>写在标签的 style 属性里，只作用于当前标签。优先级高，但不方便维护。</p></div>
+      <div class="kw-card"><h3>内部样式</h3><p>写在 head 的 &lt;style&gt; 标签里，作用于整个页面，练习时最常用。</p></div>
+      <div class="kw-card"><h3>外部样式</h3><p>单独存成 .css 文件，用 link 引入，多个页面共用，正式项目都用这种。</p></div>
+    </div>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>link.html</span></div>
+      <pre><span class="k">&lt;link</span> <span class="f">rel</span>=<span class="s">"stylesheet"</span> <span class="f">href</span>=<span class="s">"style.css"</span><span class="k">&gt;</span>   <span class="c">&lt;!-- 外部样式 --&gt;</span></pre>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>选择器：先选中，再美化</h2></div>
+    <table class="tbl">
+      <tr><th>选择器</th><th>写法</th><th>作用范围</th></tr>
+      <tr><td>标签选择器</td><td><code>p { }</code></td><td>页面上所有 p 标签</td></tr>
+      <tr><td>类选择器</td><td><code>.title { }</code></td><td>class="title" 的所有元素，最常用</td></tr>
+      <tr><td>id 选择器</td><td><code>#banner { }</code></td><td>页面唯一元素，一个 id 只能用一次</td></tr>
+      <tr><td>后代选择器</td><td><code>.card p { }</code></td><td>class 为 card 的元素里面的 p</td></tr>
+      <tr><td>伪类</td><td><code>a:hover { }</code></td><td>鼠标悬停时的状态</td></tr>
+    </table>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>style.css</span></div>
+      <pre><span class="c">/* 规则 = 选择器 + { 属性: 值; } */</span>
+<span class="f">h1</span> { color: <span class="s">#22d3ee</span>; font-size: <span class="s">28px</span>; }
+
+<span class="f">.card</span> {
+    background: <span class="s">#0e172a</span>;
+    border-radius: <span class="s">12px</span>;
+    padding: <span class="s">20px</span>;
+}
+
+<span class="f">.card</span> <span class="f">p</span> { color: <span class="s">#93a4c3</span>; line-height: <span class="s">1.8</span>; }
+
+<span class="f">a</span><span class="f">:hover</span> { color: <span class="s">#8b5cf6</span>; }</pre>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>盒模型</h2><span class="hint">布局的地基</span></div>
+    <div class="panel">
+      <p style="font-size:14px;color:#c4d2ea">每个元素都是一个盒子，由内到外四层：<b style="color:#22d3ee">内容 content</b> → <b style="color:#34d399">内边距 padding</b> → <b style="color:#fbbf24">边框 border</b> → <b style="color:#8b5cf6">外边距 margin</b>。</p>
+    </div>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>box.css</span></div>
+      <pre><span class="f">.card</span> {
+    width: <span class="s">300px</span>;
+    padding: <span class="s">20px</span>;              <span class="c">/* 内容到边框的距离 */</span>
+    border: <span class="s">1px solid #22d3ee</span>;
+    margin: <span class="s">16px</span>;              <span class="c">/* 盒子与盒子之间的距离 */</span>
+    box-sizing: <span class="s">border-box</span>;   <span class="c">/* 让 width 包含 padding 和边框 */</span>
+}</pre>
+    </div>
+    <div class="note warn">不加 <b>box-sizing: border-box</b> 时，写 width:300px 再加 20px 内边距，实际占位会变成 340px，排着排着就溢出了。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>Flex 与 Grid 布局</h2></div>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>layout.css</span></div>
+      <pre><span class="c">/* Flex：一维排列，做导航、卡片行最合适 */</span>
+<span class="f">.row</span> {
+    display: <span class="s">flex</span>;
+    justify-content: <span class="s">space-between</span>;   <span class="c">/* 主轴：两端对齐 */</span>
+    align-items: <span class="s">center</span>;            <span class="c">/* 交叉轴：垂直居中 */</span>
+    gap: <span class="s">16px</span>;                     <span class="c">/* 子项间距 */</span>
+    flex-wrap: <span class="s">wrap</span>;                <span class="c">/* 放不下就换行 */</span>
+}
+
+<span class="c">/* Grid：二维网格，做等宽卡片墙最合适 */</span>
+<span class="f">.gallery</span> {
+    display: <span class="s">grid</span>;
+    grid-template-columns: <span class="s">repeat(auto-fill, minmax(240px, 1fr))</span>;
+    gap: <span class="s">16px</span>;
+}</pre>
+    </div>
+    <div class="note tip"><b>repeat(auto-fill, minmax(240px,1fr))</b> 这一句会自动算列数：屏幕宽就多几列，窄就少几列，不用写媒体查询也能自适应。</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>响应式：手机上也好看</h2></div>
+    <div class="code">
+      <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>media.css</span></div>
+      <pre><span class="c">/* 屏幕宽度小于等于 820px 时，应用下面的样式 */</span>
+<span class="k">@media</span> (max-width: <span class="s">820px</span>) {
+    <span class="f">.row</span> { flex-direction: <span class="s">column</span>; }
+    <span class="f">h1</span>   { font-size: <span class="s">26px</span>; }
+    <span class="f">.gallery</span> { grid-template-columns: <span class="s">repeat(2, 1fr)</span>; }
+}</pre>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>本章小结</h2></div>
+    <div class="panel">
+      <ul class="list">
+        <li>CSS 规则 = <b>选择器 + { 属性: 值; }</b>，选择器选不中，样式就等于没写。</li>
+        <li>盒模型决定大小和间距， 布局先想清楚是横排（ Flex）  还是网格（Grid）。</li>
+        <li>优先级：行内 &gt; id &gt; 类 &gt; 标签，冲突时按这个顺序生效。</li>
+        <li>写完一定缩窗口试一遍，看手机宽度下有没有挤爆或重叠。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 无锡研学 ==================== -->
+<section id="view-life" class="view">
+  <div class="pagehead">
+    <div class="badge">05 / LIFE IN WUXI</div>
+    <h1>无锡研学记录</h1>
+    <p>培训之外，跟着老师和同学走了惠山古镇、寄畅园、天下第二泉，还动手做了一回惠山泥人。这些照片记下了那段日子。</p>
+    <div class="deco">WX</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>行程时间线</h2></div>
+    <div class="panel">
+      <div class="timeline">
+        <div class="tl"><div class="when">WEEK 01 — 02</div><h4>数据库与编程入门</h4><p>SQL Server 建库建表、增删改查；Python 变量、判断、循环，每天上机练。</p></div>
+        <div class="tl"><div class="when">WEEK 03 — 04</div><h4>网页实战</h4><p>HTML 搭结构、CSS 调样式，边学边做，把这个展示站从零写出来。</p></div>
+        <div class="tl"><div class="when">WEEKEND</h4><h4>惠山古镇研学</h4><p>寄畅园、天下第二泉、惠山寺一路走，还体验了惠山泥人的手工制作。</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>照片墙</h2><span class="hint">自动轮播 · 每 2 秒切换 · 点击画面放大</span></div>
+    <div class="carousel" data-interval="2000">
+      <div class="slides">
+        <div class="slide ph01" aria-label="寄畅园门前合影"><div class="cap">寄畅园门前 · 班级合影</div></div>
+        <div class="slide ph02" aria-label="古镇街巷"><div class="cap">惠山古镇 · 街巷行走</div></div>
+        <div class="slide ph03" aria-label="寄畅园全体合影"><div class="cap">寄畅园 · 全体合影</div></div>
+        <div class="slide ph04" aria-label="池畔合影"><div class="cap">池畔红枫 · 同学合影</div></div>
+        <div class="slide ph05" aria-label="天下第二泉"><div class="cap">天下第二泉 · 合影</div></div>
+        <div class="slide ph06" aria-label="惠山泥人体验"><div class="cap">惠山泥人 · 手工体验</div></div>
+        <div class="slide ph07" aria-label="园中亭台"><div class="cap">园中亭台 · 远眺龙光塔</div></div>
+        <div class="slide ph08" aria-label="古镇秋景"><div class="cap">古镇秋景 · 结伴而行</div></div>
+        <div class="slide ph09" aria-label="园中留影"><div class="cap">园中留影</div></div>
+        <div class="slide ph10" aria-label="出行记录"><div class="cap">出行记录</div></div>
+        <div class="slide ph11" aria-label="街景"><div class="cap">无锡街景</div></div>
+        <div class="slide ph12" aria-label="惠山寺前合影"><div class="cap">惠山寺前 · 合影</div></div>
+      </div>
+      <button class="cbtn prev" type="button" aria-label="上一张">&#8249;</button>
+      <button class="cbtn next" type="button" aria-label="下一张">&#8250;</button>
+      <div class="dots"></div>
+      <div class="count"><span class="now">01</span> / 12</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>这一段最想记下的话</h2></div>
+    <div class="note tip">
+      从伊犁到无锡，一千多公里。刚来的时候连 SQL 的语法都记不住，写网页只知道往 body 里堆文字。
+      一个多月以后，能自己建表、写查询、用 Python 处理数据，也能从零把这套页面写出来 —— 这些才是我带得走的东西。
+    </div>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  <span>© 2026 小迪在江苏省无锡技师培训学院的培训成果daily</span>
+  <span class="r">SQL SERVER / PYTHON / HTML / CSS</span>
+</footer>
+
+<!-- 灯箱 -->
+<div class="lb" id="lb">
+  <button class="close" id="lbClose">×</button>
+  <div class="frame">
+    <img id="lbImg" src="" alt="">
+    <div class="cap" id="lbCap"></div>
+  </div>
+</div>
+
+<script>
+/* ============ 路由 ============ */
+var views = ['home', 'sql', 'python', 'html', 'css', 'life'];
+
+function showView() {
+  var hash = location.hash.replace('#', '') || 'home';
+  if (views.indexOf(hash) === -1) hash = 'home';
+
+  views.forEach(function (v) {
+    var el = document.getElementById('view-' + v);
+    if (el) el.classList.toggle('on', v === hash);
+  });
+
+  document.querySelectorAll('.navlinks a').forEach(function (a) {
+    a.classList.toggle('on', a.getAttribute('href') === '#' + hash);
+  });
+
+  window.scrollTo(0, 0);
+  revealInit();
+}
+
+window.addEventListener('hashchange', showView);
+showView();
+
+/* ============ 滚动入场 ============ */
+var io = null;
+if ('IntersectionObserver' in window) {
+  io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+}
+
+function revealInit() {
+  if (!io) return;
+  var nodes = document.querySelectorAll('.view.on .sec, .view.on .hero, .view.on .pagehead');
+  nodes.forEach(function (n) {
+    if (!n.classList.contains('fade')) {
+      n.classList.add('fade');
+      io.observe(n);
+    }
+  });
+}
+
+/* ============ 自动轮播 ============ */
+document.querySelectorAll('.carousel').forEach(function (car) {
+  var slides = Array.prototype.slice.call(car.querySelectorAll('.slide'));
+  var dotsBox = car.querySelector('.dots');
+  var now = car.querySelector('.now');
+  var gap = parseInt(car.getAttribute('data-interval'), 10) || 2000;
+  var i = 0, timer = null;
+
+  var dots = slides.map(function (s, k) {
+    var d = document.createElement('i');
+    d.addEventListener('click', function (e) {
+      e.stopPropagation();
+      show(k);
+      play();
+    });
+    dotsBox.appendChild(d);
+    return d;
+  });
+
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+  function show(n) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach(function (s, k) { s.classList.toggle('on', k === i); });
+    var box = car.querySelector('.slides');
+    if (box) { box.classList.remove('flash'); void box.offsetWidth; box.classList.add('flash'); }
+    dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+    if (now) now.textContent = pad(i + 1);
+  }
+
+  function stop() { if (timer) { clearInterval(timer); timer = null; } }
+  function play() { stop(); timer = setInterval(function () { show(i + 1); }, gap); }
+
+  car.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); show(i + 1); play(); });
+  car.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); show(i - 1); play(); });
+  car.addEventListener('mouseenter', stop);
+  car.addEventListener('mouseleave', play);
+
+  var x0 = null;
+  car.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; stop(); }, { passive: true });
+  car.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 40) { dx < 0 ? show(i + 1) : show(i - 1); }
+    x0 = null;
+    play();
+  });
+
+  show(0);
+  play();
+});
+
+/* ============ 照片放大 ============ */
+var lb = document.getElementById('lb');
+var lbImg = document.getElementById('lbImg');
+var lbCap = document.getElementById('lbCap');
+
+/* 照片地址写在 style.css 的 .phXX 规则里，这里直接读背景图地址 */
+document.querySelectorAll('.slide').forEach(function (shot) {
+  shot.addEventListener('click', function () {
+    var cap = shot.querySelector('.cap');
+    var bg = getComputedStyle(shot).backgroundImage || '';
+    var url = bg.replace(/^url\(["']?/, '').replace(/["']?\)$/, '');
+    if (!url) return;
+    lbImg.src = url;
+    lbImg.alt = shot.getAttribute('aria-label') || '';
+    lbCap.textContent = cap ? cap.innerText : '';
+    lb.classList.add('on');
+  });
+});
+
+function closeLb() {
+  lb.classList.remove('on');
+  lbImg.src = '';
+}
+document.getElementById('lbClose').addEventListener('click', closeLb);
+lb.addEventListener('click', function (e) {
+  if (e.target === lb) closeLb();
+});
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape') closeLb();
+});
+</script>
+<script>
+/* ============ 科技感特效 ============ */
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- 鼠标光晕 ---- */
+  var glow = document.querySelector('.fx-glow');
+  if (glow && !reduce) {
+    var gx = window.innerWidth / 2, gy = window.innerHeight / 2, tx = gx, ty = gy;
+    document.addEventListener('mousemove', function (e) { tx = e.clientX; ty = e.clientY; });
+    (function loop() {
+      gx += (tx - gx) * 0.14;
+      gy += (ty - gy) * 0.14;
+      glow.style.transform = 'translate3d(' + gx + 'px,' + gy + 'px,0)';
+      requestAnimationFrame(loop);
+    })();
+  }
+
+  /* ---- 卡片 3D 倾斜 ---- */
+  if (!reduce) {
+    document.querySelectorAll('.course, .kw-card').forEach(function (el) {
+      el.addEventListener('mousemove', function (e) {
+        var r = el.getBoundingClientRect();
+        var px = (e.clientX - r.left) / r.width - 0.5;
+        var py = (e.clientY - r.top) / r.height - 0.5;
+        el.style.setProperty('--ry', (px * 12).toFixed(2) + 'deg');
+        el.style.setProperty('--rx', (-py * 10).toFixed(2) + 'deg');
+      });
+      el.addEventListener('mouseleave', function () {
+        el.style.setProperty('--ry', '0deg');
+        el.style.setProperty('--rx', '0deg');
+      });
+    });
+  }
+
+  /* ---- 粒子星链 ---- */
+  var cv = document.getElementById('fx');
+  if (!cv || reduce) return;
+  var ctx = cv.getContext('2d');
+  var W = 0, H = 0, DPR = Math.min(window.devicePixelRatio || 1, 2);
+  var pts = [], mouse = { x: -9999, y: -9999 }, raf = null;
+
+  function resize() {
+    W = cv.clientWidth; H = cv.clientHeight;
+    cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR);
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  }
+  function build() {
+    var n = W < 820 ? 40 : 110;
+    pts = [];
+    for (var i = 0; i < n; i++) {
+      pts.push({
+        x: Math.random() * W, y: Math.random() * H,
+        vx: (Math.random() - 0.5) * 0.55, vy: (Math.random() - 0.5) * 0.55,
+        r: 0.8 + Math.random() * 1.4
+      });
+    }
+  }
+  resize(); build();
+
+  document.addEventListener('mousemove', function (e) { mouse.x = e.clientX; mouse.y = e.clientY; });
+  document.addEventListener('mouseout', function () { mouse.x = -9999; mouse.y = -9999; });
+
+  var LINK = 150, LINK2 = LINK * LINK;
+
+  function frame() {
+    ctx.clearRect(0, 0, W, H);
+    var i, j, p, a, b, dx, dy, d2, d, ax, ay, dd, mx, my, md;
+    for (i = 0; i < pts.length; i++) {
+      p = pts[i];
+      p.x += p.vx; p.y += p.vy;
+      if (p.x < 0 || p.x > W) p.vx *= -1;
+      if (p.y < 0 || p.y > H) p.vy *= -1;
+      dx = mouse.x - p.x; dy = mouse.y - p.y; d2 = dx * dx + dy * dy;
+      if (d2 < 90000 && d2 > 4) { d = Math.sqrt(d2); p.x += dx / d * 0.7; p.y += dy / d * 0.7; }
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, 6.2832);
+      ctx.fillStyle = i % 3 === 0 ? 'rgba(188,150,255,.78)' : 'rgba(120,225,255,.75)';
+      ctx.fill();
+    }
+    for (i = 0; i < pts.length; i++) {
+      a = pts[i];
+      for (j = i + 1; j < pts.length; j++) {
+        b = pts[j];
+        ax = a.x - b.x; ay = a.y - b.y; dd = ax * ax + ay * ay;
+        if (dd < LINK2) {
+          ctx.strokeStyle = 'rgba(90,180,255,' + ((1 - dd / LINK2) * 0.35).toFixed(3) + ')';
+          ctx.lineWidth = 1;
+          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+        }
+      }
+      mx = a.x - mouse.x; my = a.y - mouse.y; md = mx * mx + my * my;
+      if (md < 90000) {
+        ctx.strokeStyle = 'rgba(150,240,255,' + ((1 - md / 90000) * 0.5).toFixed(3) + ')';
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
+      }
+    }
+    raf = requestAnimationFrame(frame);
+  }
+
+  window.addEventListener('resize', function () { resize(); build(); });
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) { if (raf) { cancelAnimationFrame(raf); raf = null; } }
+    else if (!raf) frame();
+  });
+  frame();
+})();
+</script>
+<script>
+/* ============ 绚丽层 v2 ============ */
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- 顶部加载光条 ---- */
+  var bar = document.getElementById('loadbar');
+  if (bar) {
+    window.addEventListener('load', function () {
+      bar.style.width = '100%';
+      setTimeout(function () { bar.style.opacity = '0'; }, 1000);
+    });
+  }
+
+  /* ---- 数字滚动 ---- */
+  var nums = document.querySelectorAll('.stat .num');
+  var counted = false;
+  function countUp() {
+    if (counted) return; counted = true;
+    Array.prototype.forEach.call(nums, function (el) {
+      var txt = (el.textContent || '').trim();
+      var num = parseInt(txt, 10) || 0;
+      var suffix = txt.replace(/[0-9]/g, '');
+      var pad = /^0\d/.test(txt);
+      var dur = 1300, t0 = null;
+      function step(ts) {
+        if (t0 === null) t0 = ts;
+        var p = Math.min(1, (ts - t0) / dur);
+        var e = 1 - Math.pow(1 - p, 3);
+        var v = Math.round(num * e);
+        el.textContent = (pad ? String(v).padStart(2, '0') : String(v)) + suffix;
+        if (p < 1) requestAnimationFrame(step);
+      }
+      if (reduce) { el.textContent = txt; return; }
+      el.textContent = (pad ? '00' : '0') + suffix;
+      requestAnimationFrame(step);
+    });
+  }
+  var hero = document.querySelector('.hero');
+  if (hero && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (en) {
+      if (en[0].isIntersecting) countUp();
+    }, { threshold: 0.25 }).observe(hero);
+  } else { countUp(); }
+
+  /* ---- 点击涟漪 ---- */
+  if (!reduce) {
+    document.addEventListener('click', function (e) {
+      var r = document.createElement('span');
+      r.className = 'ripple';
+      r.style.left = e.clientX + 'px';
+      r.style.top = e.clientY + 'px';
+      document.body.appendChild(r);
+      setTimeout(function () { if (r.parentNode) r.parentNode.removeChild(r); }, 800);
+    });
+  }
+})();
+</script>
+</body>
+</html>

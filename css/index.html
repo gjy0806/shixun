@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>从伊犁到无锡 · 软件技术实训纪实 | 小塔同学</title>
+<meta name="description" content="新疆伊犁技师学院小塔同学在江苏省无锡技师学院为期一个多月的软件技术培训：SQL Server、Python、HTML、CSS，以及在无锡的学习与生活记录。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' font-family='monospace' font-weight='700' fill='%2304121a'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ===== 顶部导航 ===== -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="#/home" class="brand">
+      <span class="brand-logo">塔</span>
+      <span class="brand-text">小塔的实训日志<small>YILI → WUXI · SOFTWARE TECH</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#/home" data-route="home">首页</a></li>
+      <li><a href="#/sql" data-route="sql">SQL Server</a></li>
+      <li><a href="#/py" data-route="py">Python</a></li>
+      <li><a href="#/html" data-route="html">HTML</a></li>
+      <li><a href="#/css" data-route="css">CSS</a></li>
+      <li><a href="#/life" data-route="life">无锡生活</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<!-- ===== 视图：首页 ===== -->
+<section class="view" id="view-home">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Wuxi Training Report · 2026</span>
+        <h1>从伊犁到无锡，<br>在<span class="grad-text">代码里成长</span>的一个多月</h1>
+        <p class="lead">
+          我是来自新疆伊犁技师学院的小塔同学，来到江苏省无锡技师学院参加为期一个多月的软件技术培训。
+          这段时间里，我系统学习了 <b>SQL Server 数据库</b>、<b>Python 编程</b>、<b>HTML 网页结构</b> 与 <b>CSS 样式布局</b>，
+          从课堂笔记到机房实操，一步步搭建起自己的技术基础。
+        </p>
+        <div class="hero-meta">
+          <span class="chip">出发地 · <b>伊犁技师学院</b></span>
+          <span class="chip">实训地 · <b>无锡技师学院</b></span>
+          <span class="chip">方向 · <b>软件技术</b></span>
+          <span class="chip">周期 · <b>一个多月</b></span>
+        </div>
+        <div class="hero-actions">
+          <a href="#/sql" class="btn btn-primary">查看课程地图 →</a>
+          <a href="#/life" class="btn btn-ghost">我的无锡生活</a>
+        </div>
+      </div>
+      <div class="hero-side">
+        <div class="row"><span>学员</span><span>小塔同学</span></div>
+        <div class="row"><span>原院校</span><span>新疆伊犁技师学院</span></div>
+        <div class="row"><span>实训院校</span><span>江苏省无锡技师学院</span></div>
+        <div class="row"><span>学习方向</span><span>软件技术 / 全栈入门</span></div>
+        <div class="row"><span>已学课程</span><span>SQL · Python · HTML · CSS</span></div>
+        <div class="terminal">
+          <div class="terminal-bar"><i style="background:#f87171"></i><i style="background:#fbbf24"></i><i style="background:#34d399"></i></div>
+          <div class="terminal-body">
+            <div><span class="p">塔@wuxi</span>:~$ train --start</div>
+            <div><span class="ok">✔</span> 环境初始化完成</div>
+            <div><span class="ok">✔</span> SQL Server 已连接</div>
+            <div><span class="ok">✔</span> Python 虚拟环境就绪</div>
+            <div><span class="ok">✔</span> HTML / CSS 页面编译通过</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats reveal">
+      <div class="stat"><div class="num">04</div><div class="lbl">门核心课程</div></div>
+      <div class="stat"><div class="num">30+</div><div class="lbl">天机房实训</div></div>
+      <div class="stat"><div class="num">40+</div><div class="lbl">个语法知识点</div></div>
+      <div class="stat"><div class="num">01</div><div class="lbl">份结业网页作品</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="wrap">
+      <span class="eyebrow">Curriculum · 课程地图</span>
+      <h2>四门技术，串起一条网页开发学习线</h2>
+      <p class="lead" style="margin-bottom:28px">先学数据库存数据，再用 Python 处理逻辑，最后用 HTML 搭骨架、用 CSS 做美化——每一门点进去都有详细讲解和课堂示例代码。</p>
+      <div class="cards">
+        <a href="#/sql" class="tech-card reveal">
+          <div class="icon ic-sql">SQL</div>
+          <h3>SQL Server</h3>
+          <p>关系型数据库入门：建库建表、增删改查、连接查询与分组统计。</p>
+          <span class="go">进入章节 →</span>
+        </a>
+        <a href="#/py" class="tech-card reveal">
+          <div class="icon ic-py">Py</div>
+          <h3>Python</h3>
+          <p>变量、列表、字典、循环与函数，搭配 openpyxl 处理表格数据。</p>
+          <span class="go">进入章节 →</span>
+        </a>
+        <a href="#/html" class="tech-card reveal">
+          <div class="icon ic-html">&lt;/&gt;</div>
+          <h3>HTML</h3>
+          <p>网页骨架：常用标签、表单、表格与语义化结构。</p>
+          <span class="go">进入章节 →</span>
+        </a>
+        <a href="#/css" class="tech-card reveal">
+          <div class="icon ic-css">CSS</div>
+          <h3>CSS</h3>
+          <p>选择器、盒模型、颜色字体与 Flex / Grid 布局美化。</p>
+          <span class="go">进入章节 →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="wrap">
+      <span class="eyebrow">Timeline · 学习路线</span>
+      <h2>这一个多月，我是这样走过来的</h2>
+      <div class="timeline" style="margin-top:28px">
+        <div class="tl-item reveal">
+          <div class="tl-date">PHASE 01 · 数据库基础</div>
+          <h3>认识 SQL Server 与数据表</h3>
+          <p>从安装 SSMS 开始，理解数据库、表、行与列的概念，练习最基本的查询语句，把数据"存进去、取出来"。</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-date">PHASE 02 · 编程入门</div>
+          <h3>Python 语法与数据处理</h3>
+          <p>熟悉 Python 开发环境与 VS Code，掌握基本数据结构和函数，用 openpyxl 读写 Excel 表格，完成小练习。</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-date">PHASE 03 · 网页结构</div>
+          <h3>HTML 搭建页面骨架</h3>
+          <p>学习标签语义、列表、表格和表单，把一段文字、一张图片、一个输入框摆进页面里。</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-date">PHASE 04 · 样式与结业</div>
+          <h3>CSS 美化与整站整合</h3>
+          <p>用盒模型和 Flex / Grid 完成排版，配色、字体、间距统一调整，最终把四门知识整合到这个网页作品里。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== 视图：SQL Server ===== -->
+<section class="view" id="view-sql">
+  <div class="wrap hero-page">
+    <span class="eyebrow">01 · DATABASE</span>
+    <h1>SQL Server <span class="grad-text">数据库入门</span></h1>
+    <p class="lead">SQL Server 是微软推出的关系型数据库管理系统，我们通过 SSMS（SQL Server Management Studio）连接数据库，用 T-SQL 语句完成数据的存储、查询与统计。它是整个软件项目里"存放数据"的那一层。</p>
+    <div class="tags">
+      <span class="chip">类型 · <b>关系型数据库 RDBMS</b></span>
+      <span class="chip">工具 · <b>SSMS</b></span>
+      <span class="chip">语言 · <b>T-SQL</b></span>
+      <span class="chip">关键词 · <b>增删改查 / 连接 / 分组</b></span>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:10px">
+    <div class="wrap grid-2">
+      <div class="panel reveal">
+        <h3>📦 核心概念</h3>
+        <ul>
+          <li><b>数据库（Database）</b>：一个项目的数据容器，里面可以有多张表。</li>
+          <li><b>表（Table）</b>：由行和列组成，类似一张 Excel 工作表。</li>
+          <li><b>行（Row / 记录）</b>：一条具体的数据，比如一名学生的信息。</li>
+          <li><b>列（Column / 字段）</b>：数据的类别，比如姓名、年龄、学号。</li>
+          <li><b>主键（Primary Key）</b>：能唯一标识每一行的字段，不能重复、不能为空。</li>
+          <li><b>外键（Foreign Key）</b>：把两张表关联起来的字段。</li>
+        </ul>
+      </div>
+      <div class="panel reveal">
+        <h3>🧱 常用数据类型</h3>
+        <table class="kv-table">
+          <thead><tr><th>类型</th><th>用途</th></tr></thead>
+          <tbody>
+            <tr><td><b>INT</b></td><td>整数，如年龄、编号</td></tr>
+            <tr><td><b>CHAR / VARCHAR</b></td><td>定长 / 变长字符串，如姓名、地址</td></tr>
+            <tr><td><b>DECIMAL / NUMERIC</b></td><td>带小数的数值，如成绩、金额</td></tr>
+            <tr><td><b>DATE / DATETIME</b></td><td>日期或日期时间</td></tr>
+            <tr><td><b>BIT</b></td><td>布尔值：0 或 1</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:10px">
+    <div class="wrap">
+      <span class="eyebrow">Syntax · 课堂示例代码</span>
+      <h2>从建表到查询，常用 T-SQL 语句</h2>
+
+      <div class="code-block reveal">
+        <div class="code-head"><span>-- 1. 创建数据库与数据表</span><button class="copy-btn">复制</button></div>
+<pre><code><span class="cm">-- 创建数据库</span>
+<span class="kw">CREATE DATABASE</span> WuxiTraining;
+<span class="kw">USE</span> WuxiTraining;
+
+<span class="cm">-- 创建学生表</span>
+<span class="kw">CREATE TABLE</span> Students (
+    Id     <span class="tp">INT</span> <span class="kw">PRIMARY KEY</span> <span class="kw">IDENTITY</span>(1,1),
+    Name   <span class="tp">VARCHAR</span>(<span class="nm">20</span>) <span class="kw">NOT NULL</span>,
+    Age    <span class="tp">INT</span>,
+    Major  <span class="tp">VARCHAR</span>(<span class="nm">30</span>),
+    JoinDate <span class="tp">DATE</span>
+);</code></pre>
+      </div>
+
+      <div class="code-block reveal">
+        <div class="code-head"><span>-- 2. 插入与查询数据</span><button class="copy-btn">复制</button></div>
+<pre><code><span class="cm">-- 插入记录</span>
+<span class="kw">INSERT INTO</span> Students (Name, Age, Major, JoinDate)
+<span class="kw">VALUES</span> (<span class="str">'小塔'</span>, <span class="nm">19</span>, <span class="str">'软件技术'</span>, <span class="str">'2026-10-12'</span>);
+
+<span class="cm">-- 查询全部字段</span>
+<span class="kw">SELECT</span> * <span class="kw">FROM</span> Students;
+
+<span class="cm">-- 条件查询 + 排序</span>
+<span class="kw">SELECT</span> Name, Major, Age
+<span class="kw">FROM</span> Students
+<span class="kw">WHERE</span> Major = <span class="str">'软件技术'</span>
+<span class="kw">ORDER BY</span> Age <span class="kw">DESC</span>;</code></pre>
+      </div>
+
+      <div class="code-block reveal">
+        <div class="code-head"><span>-- 3. 聚合、分组与连接查询</span><button class="copy-btn">复制</button></div>
+<pre><code><span class="cm">-- 按专业统计人数与平均年龄</span>
+<span class="kw">SELECT</span> Major,
+       <span class="fn">COUNT</span>(*) <span class="kw">AS</span> 人数,
+       <span class="fn">AVG</span>(Age) <span class="kw">AS</span> 平均年龄
+<span class="kw">FROM</span> Students
+<span class="kw">GROUP BY</span> Major;
+
+<span class="cm">-- 两张表连接：学生表 + 成绩表</span>
+<span class="kw">SELECT</span> s.Name, c.Course, c.Score
+<span class="kw">FROM</span> Students s
+<span class="kw">INNER JOIN</span> Courses c <span class="kw">ON</span> s.Id = c.StudentId
+<span class="kw">WHERE</span> c.Score &gt;= <span class="nm">80</span>;</code></pre>
+      </div>
+
+      <div class="panel reveal" style="margin-top:22px">
+        <h3>🔑 常用关键字速查</h3>
+        <table class="kv-table">
+          <thead><tr><th>关键字</th><th>作用</th></tr></thead>
+          <tbody>
+            <tr><td><b>SELECT / FROM</b></td><td>查询字段，指定来源表</td></tr>
+            <tr><td><b>WHERE</b></td><td>按条件过滤记录</td></tr>
+            <tr><td><b>INSERT INTO / VALUES</b></td><td>新增一条记录</td></tr>
+            <tr><td><b>UPDATE / SET</b></td><td>修改已有记录（常配 WHERE）</td></tr>
+            <tr><td><b>DELETE</b></td><td>删除记录（常配 WHERE）</td></tr>
+            <tr><td><b>GROUP BY / HAVING</b></td><td>分组统计 / 对分组结果过滤</td></tr>
+            <tr><td><b>ORDER BY</b></td><td>按字段排序（ASC 升序 / DESC 降序）</td></tr>
+            <tr><td><b>JOIN … ON</b></td><td>多表连接查询</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:10px">
+    <div class="wrap">
+      <span class="eyebrow">Gains · 我的收获</span>
+      <div class="gains">
+        <div class="gain reveal"><div class="g-icon">// 01</div><h3>理解数据是怎么存的</h3><p>明白了表、字段、主键之间的关系，知道一条记录在数据库里长什么样。</p></div>
+        <div class="gain reveal"><div class="g-icon">// 02</div><h3>会写基础查询</h3><p>能独立完成条件查询、排序、分组统计和简单的两表连接。</p></div>
+        <div class="gain reveal"><div class="g-icon">// 03</div><h3>养成安全习惯</h3><p>记住 UPDATE、DELETE 一定要带 WHERE，避免误操作整张表。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== 视图：Python ===== -->
+<section class="view" id="view-py">
+  <div class="wrap hero-page">
+    <span class="eyebrow">02 · PROGRAMMING</span>
+    <h1>Python <span class="grad-text">编程入门</span></h1>
+    <p class="lead">Python 是一门语法简洁、可读性强的解释型语言，非常适合编程入门。我们在 VS Code 中编写代码，用 conda 管理虚拟环境，从变量、数据结构练到函数，并用 openpyxl 完成表格数据的读写处理。</p>
+    <div class="tags">
+      <span class="chip">类型 · <b>解释型 / 动态类型</b></span>
+      <span class="chip">编辑器 · <b>VS Code</b></span>
+      <span class="chip">环境 · <b>conda 虚拟环境</b></span>
+      <span class="chip">常用库 · <b>openpyxl / requests</b></span>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:10px">
+    <div class="wrap grid-2">
+      <div class="panel reveal">
+        <h3>🛠️ 开发环境搭建</h3>
+        <ul>
+          <li><b>安装 Python</b>：从官网下载安装包，勾选加入环境变量。</li>
+          <li><b>conda 环境</b>：用 <span style="font-family:var(--mono);color:var(--cyan)">conda create -n py311 python=3.11</span> 创建独立环境，避免版本冲突。</li>
+          <li><b>VS Code</b>：安装 Python 扩展，选择对应解释器后即可运行。</li>
+          <li><b>安装第三方库</b>：<span style="font-family:var(--mono);color:var(--cyan)">pip install openpyxl</span>。</li>
+          <li><b>运行方式</b>：在终端执行 <span style="font-family:var(--mono);color:var(--cyan)">python 文件名.py</span>。</li>
+        </ul>
+      </div>
+      <div class="panel reveal">
+        <h3>🧺 常用数据结构</h3>
+        <table class="kv-table">
+          <thead><tr><th>结构</th><th>特点</th></tr></thead>
+          <tbody>
+            <tr><td><b>列表 list</b></td><td>有序、可修改，用方括号 [ ]</td></tr>
+            <tr><td><b>元组 tuple</b></td><td>有序、不可修改，用圆括号 ( )</td></tr>
+            <tr><td><b>字典 dict</b></td><td>键值对 {key: value}，按键取值</td></tr>
+            <tr><td><b>字符串 str</b></td><td>文本，支持切片与拼接</td></tr>
+            <tr><td><b>集合 set</b></td><td>无序、元素不重复</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:10px">
+    <div class="wrap">
+      <span class="eyebrow">Syntax · 课堂示例代码</span>
+      <h2>基础语法与小练习</h2>
+
+      <div class="code-block reveal">
+        <div class="code-head"><span># 1. 变量、列表与字典</span><button class="copy-btn">复制</button></div>
+<pre><code><span class="cm"># 变量与基本类型</span>
+name = <span class="str">"小塔"</span>
+age = <span class="nm">19</span>
+score = <span class="nm">92.5</span>
+
+<span class="cm"># 列表：有序集合，可增删改</span>
+courses = [<span class="str">"SQL Server"</span>, <span class="str">"Python"</span>, <span class="str">"HTML"</span>, <span class="str">"CSS"</span>]
+courses.append(<span class="str">"JavaScript"</span>)
+
+<span class="cm"># 字典：键值对</span>
+student = {
+    <span class="str">"name"</span>: <span class="str">"小塔"</span>,
+    <span class="str">"major"</span>: <span class="str">"软件技术"</span>,
+    <span class="str">"courses"</span>: courses
+}
+<span class="fn">print</span>(student[<span class="str">"name"</span>], student[<span class="str">"major"</span>])</code></pre>
+      </div>
+
+      <div class="code-block reveal">
+        <div class="code-head"><span># 2. 条件、循环与函数</span><button class="copy-btn">复制</button></div>
+<pre><code><span class="cm"># 遍历列表</span>
+<span class="kw">for</span> course <span class="kw">in</span> courses:
+    <span class="fn">print</span>(<span class="str">"课程："</span>, course)
+
+<span class="cm"># 条件判断</span>
+<span class="kw">def</span> <span class="fn">grade</span>(score):
+    <span class="kw">if</span> score &gt;= <span class="nm">90</span>:
+        <span class="kw">return</span> <span class="str">"优秀"</span>
+    <span class="kw">elif</span> score &gt;= <span class="nm">70</span>:
+        <span class="kw">return</span> <span class="str">"良好"</span>
+    <span class="kw">else</span>:
+        <span class="kw">return</span> <span class="str">"继续加油"</span>
+
+<span class="fn">print</span>(<span class="fn">grade</span>(<span class="nm">92.5</span>))</code></pre>
+      </div>
+
+      <div class="code-block reveal">
+        <div class="code-head"><span># 3. openpyxl 读写 Excel 表格</span><button class="copy-btn">复制</button></div>
+<pre><code><span class="kw">from</span> openpyxl <span class="kw">import</span> Workbook
+
+wb = <span class="fn">Workbook</span>()
+ws = wb.active
+ws.title = <span class="str">"实训记录"</span>
+
+<span class="cm"># 写入表头与一行数据</span>
+ws.append([<span class="str">"姓名"</span>, <span class="str">"课程"</span>, <span class="str">"成绩"</span>])
+ws.append([<span class="str">"小塔"</span>, <span class="str">"Python"</span>, <span class="nm">92.5</span>])
+
+wb.save(<span class="str">"training.xlsx"</span>)
+<span class="fn">print</span>(<span class="str">"表格已保存"</span>)</code></pre>
+      </div>
+
+      <div class="panel reveal" style="margin-top:22px">
+        <h3>📚 常用内置功能与第三方库</h3>
+        <table class="kv-table">
+          <thead><tr><th>名称</th><th>用途</th></tr></thead>
+          <tbody>
+            <tr><td><b>print / input</b></td><td>输出内容 / 读取键盘输入</td></tr>
+            <tr><td><b>len / range / sum</b></td><td>求长度 / 生成数字序列 / 求和</td></tr>
+            <tr><td><b>str / int / float</b></td><td>类型转换</td></tr>
+            <tr><td><b>openpyxl</b></td><td>读写 .xlsx 表格文件</td></tr>
+            <tr><td><b>requests</b></td><td>发送网络请求、获取接口数据</td></tr>
+            <tr><td><b>random / math</b></td><td>随机数 / 数学计算</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:10px">
+    <div class="wrap">
+      <span class="eyebrow">Gains · 我的收获</span>
+      <div class="gains">
+        <div class="gain reveal"><div class="g-icon">// 01</div><h3>建立编程思维</h3><p>学会把一件事拆成一步步指令，用变量、循环和函数组织代码。</p></div>
+        <div class="gain reveal"><div class="g-icon">// 02</div><h3>掌握常用数据结构</h3><p>能根据场景选用列表、字典，完成遍历、查找和统计。</p></div>
+        <div class="gain reveal"><div class="g-icon">// 03</div><h3>会处理表格数据</h3><p>用 openpyxl 把练习结果写入 Excel，初步体会程序处理数据的效率。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== 视图：HTML ===== -->
+<section class="view" id="view-html">
+  <div class="wrap hero-page">
+    <span class="eyebrow">03 · WEB STRUCTURE</span>
+    <h1>HTML <span class="grad-text">网页骨架</span></h1>
+    <p class="lead">HTML（超文本标记语言）是搭建网页的基础：它不是编程语言，而是用一组标签（Tag）来描述页面上有什么内容——标题、段落、图片、链接、列表、表格和表单。浏览器读到 HTML 后，把骨架渲染成我们看到的页面。</p>
+    <div class="tags">
+      <span class="chip">全称 · <b>HyperText Markup Language</b></span>
+      <span class="chip">组成 · <b>标签 / 属性 / 内容</b></span>
+      <span class="chip">原则 · <b>语义化</b></span>
+      <span class="chip">配套 · <b>CSS 负责美化</b></span>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:10px">
+    <div class="wrap grid-2">
+      <div class="panel reveal">
+        <h3>🏗️ 一个页面的基本结构</h3>
+        <ul>
+          <li><b>&lt;!DOCTYPE html&gt;</b>：声明文档类型，告诉浏览器这是 HTML5 页面。</li>
+          <li><b>&lt;html&gt;</b>：根标签，包裹整个页面。</li>
+          <li><b>&lt;head&gt;</b>：存放页面配置，如标题、字符编码、引入的 CSS。</li>
+          <li><b>&lt;body&gt;</b>：存放用户真正看到的页面内容。</li>
+          <li><b>标签写法</b>：多数标签成对出现，如 &lt;p&gt;…&lt;/p&gt;；少数自闭合，如 &lt;img /&gt;。</li>
+        </ul>
+      </div>
+      <div class="panel reveal">
+        <h3>🏷️ 常用标签分类</h3>
+        <table class="kv-table">
+          <thead><tr><th>分类</th><th>标签</th></tr></thead>
+          <tbody>
+            <tr><td><b>文本</b></td><td>h1~h6 标题、p 段落、span 行内、strong 加粗</td></tr>
+            <tr><td><b>链接 / 图片</b></td><td>a 超链接、img 图片</td></tr>
+            <tr><td><b>列表</b></td><td>ul 无序列表、ol 有序列表、li 列表项</td></tr>
+            <tr><td><b>表格</b></td><td>table、tr 行、td 单元格、th 表头</td></tr>
+            <tr><td><b>表单</b></td><td>form、input、button、select、textarea</td></tr>
+            <tr><td><b>语义化布局</b></td><td>header、nav、main、section、footer</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:10px">
+    <div class="wrap">
+      <span class="eyebrow">Syntax · 课堂示例代码</span>
+      <h2>动手写第一个页面</h2>
+
+      <div class="code-block reveal">
+        <div class="code-head"><span>&lt;!-- 1. 完整页面骨架 --&gt;</span><button class="copy-btn">复制</button></div>
+<pre><code><span class="kw">&lt;!DOCTYPE html&gt;</span>
+<span class="kw">&lt;html</span> <span class="tp">lang</span>=<span class="str">"zh-CN"</span><span class="kw">&gt;</span>
+<span class="kw">&lt;head&gt;</span>
+    <span class="kw">&lt;meta</span> <span class="tp">charset</span>=<span class="str">"UTF-8"</span><span class="kw">&gt;</span>
+    <span class="kw">&lt;title&gt;</span>我的实训主页<span class="kw">&lt;/title&gt;</span>
+<span class="kw">&lt;/head&gt;</span>
+<span class="kw">&lt;body&gt;</span>
+    <span class="kw">&lt;header&gt;</span>
+        <span class="kw">&lt;h1&gt;</span>小塔的实训日志<span class="kw">&lt;/h1&gt;</span>
+    <span class="kw">&lt;/header&gt;</span>
+    <span class="kw">&lt;main&gt;</span>
+        <span class="kw">&lt;p&gt;</span>在无锡技师学院学习软件技术的一个多月。<span class="kw">&lt;/p&gt;</span>
+        <span class="kw">&lt;a</span> <span class="tp">href</span>=<span class="str">"#/css"</span><span class="kw">&gt;</span>查看 CSS 章节<span class="kw">&lt;/a&gt;</span>
+    <span class="kw">&lt;/main&gt;</span>
+<span class="kw">&lt;/body&gt;</span>
+<span class="kw">&lt;/html&gt;</span></code></pre>
+      </div>
+
+      <div class="code-block reveal">
+        <div class="code-head"><span>&lt;!-- 2. 列表、表格与表单 --&gt;</span><button class="copy-btn">复制</button></div>
+<pre><code><span class="cm">&lt;!-- 无序列表 --&gt;</span>
+<span class="kw">&lt;ul&gt;</span>
+    <span class="kw">&lt;li&gt;</span>SQL Server<span class="kw">&lt;/li&gt;</span>
+    <span class="kw">&lt;li&gt;</span>Python<span class="kw">&lt;/li&gt;</span>
+    <span class="kw">&lt;li&gt;</span>HTML / CSS<span class="kw">&lt;/li&gt;</span>
+<span class="kw">&lt;/ul&gt;</span>
+
+<span class="cm">&lt;!-- 表格 --&gt;</span>
+<span class="kw">&lt;table&gt;</span>
+    <span class="kw">&lt;tr&gt;&lt;th&gt;</span>课程<span class="kw">&lt;/th&gt;&lt;th&gt;</span>成绩<span class="kw">&lt;/th&gt;&lt;/tr&gt;</span>
+    <span class="kw">&lt;tr&gt;&lt;td&gt;</span>Python<span class="kw">&lt;/td&gt;&lt;td&gt;</span>92.5<span class="kw">&lt;/td&gt;&lt;/tr&gt;</span>
+<span class="kw">&lt;/table&gt;</span>
+
+<span class="cm">&lt;!-- 简单表单 --&gt;</span>
+<span class="kw">&lt;form&gt;</span>
+    <span class="kw">&lt;input</span> <span class="tp">type</span>=<span class="str">"text"</span> <span class="tp">placeholder</span>=<span class="str">"输入姓名"</span><span class="kw">&gt;</span>
+    <span class="kw">&lt;button&gt;</span>提交<span class="kw">&lt;/button&gt;</span>
+<span class="kw">&lt;/form&gt;</span></code></pre>
+      </div>
+
+      <div class="panel reveal" style="margin-top:22px">
+        <h3>📝 写 HTML 的小原则</h3>
+        <ul>
+          <li><b>标签要闭合</b>：开始标签和结束标签一一对应，不嵌套错乱。</li>
+          <li><b>属性用双引号</b>：如 <span style="font-family:var(--mono);color:var(--cyan)">href="index.html"</span>。</li>
+          <li><b>语义优先</b>：标题用 h 系列、段落用 p、导航用 nav，而不是全部用 div。</li>
+          <li><b>结构与样式分离</b>：HTML 只放内容，外观样式交给 CSS。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:10px">
+    <div class="wrap">
+      <span class="eyebrow">Gains · 我的收获</span>
+      <div class="gains">
+        <div class="gain reveal"><div class="g-icon">// 01</div><h3>看懂网页结构</h3><p>打开任意网页都能说出哪里是标题、哪里是正文、哪里是导航。</p></div>
+        <div class="gain reveal"><div class="g-icon">// 02</div><h3>会搭常见模块</h3><p>能手写列表、表格、图片链接和基础表单页面。</p></div>
+        <div class="gain reveal"><div class="g-icon">// 03</div><h3>建立语义化意识</h3><p>写标签时先想"这块内容是什么"，再选最合适的标签。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== 视图：CSS ===== -->
+<section class="view" id="view-css">
+  <div class="wrap hero-page">
+    <span class="eyebrow">04 · WEB STYLE</span>
+    <h1>CSS <span class="grad-text">样式与布局</span></h1>
+    <p class="lead">CSS（层叠样式表）负责网页的外观：颜色、字体、间距、背景、排版和响应式布局。如果说 HTML 是房子的骨架，CSS 就是墙面、装修和家具布置。掌握选择器、盒模型与 Flex / Grid 布局，就能把普通页面做得有层次、有科技感。</p>
+    <div class="tags">
+      <span class="chip">全称 · <b>Cascading Style Sheets</b></span>
+      <span class="chip">核心 · <b>选择器 / 盒模型 / 布局</b></span>
+      <span class="chip">布局 · <b>Flex · Grid</b></span>
+      <span class="chip">适配 · <b>媒体查询响应式</b></span>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:10px">
+    <div class="wrap grid-2">
+      <div class="panel reveal">
+        <h3>🔌 三种引入方式</h3>
+        <ul>
+          <li><b>外部样式表</b>：<span style="font-family:var(--mono);color:var(--cyan)">&lt;link rel="stylesheet" href="style.css"&gt;</span>，项目最常用，样式复用。</li>
+          <li><b>内部样式表</b>：写在 HTML 的 <span style="font-family:var(--mono);color:var(--cyan)">&lt;style&gt;</span> 标签里，只作用于当前页面。</li>
+          <li><b>行内样式</b>：标签上写 <span style="font-family:var(--mono);color:var(--cyan)">style="…"</span>，优先级最高，不推荐大量使用。</li>
+          <li><b>层叠规则</b>：后面的规则覆盖前面的；行内 &gt; ID &gt; 类 &gt; 标签选择器。</li>
+        </ul>
+      </div>
+      <div class="panel reveal">
+        <h3>🎯 常用选择器</h3>
+        <table class="kv-table">
+          <thead><tr><th>选择器</th><th>示例 / 作用</th></tr></thead>
+          <tbody>
+            <tr><td><b>标签选择器</b></td><td>p { } 选中所有段落</td></tr>
+            <tr><td><b>类选择器</b></td><td>.card { } 选中 class="card"</td></tr>
+            <tr><td><b>ID 选择器</b></td><td>#title { } 选中唯一 ID</td></tr>
+            <tr><td><b>后代选择器</b></td><td>.nav a { } 选中导航内的链接</td></tr>
+            <tr><td><b>伪类</b></td><td>a:hover { } 鼠标悬停时</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:10px">
+    <div class="wrap">
+      <span class="eyebrow">Syntax · 课堂示例代码</span>
+      <h2>从基础样式到页面布局</h2>
+
+      <div class="code-block reveal">
+        <div class="code-head"><span>/* 1. 颜色、字体与基础排版 */</span><button class="copy-btn">复制</button></div>
+<pre><code><span class="cm">/* 全局文字与背景 */</span>
+body {
+  <span class="tp">font-family</span>: <span class="str">"Noto Sans SC"</span>, sans-serif;
+  <span class="tp">background</span>: <span class="nm">#070b16</span>;
+  <span class="tp">color</span>: <span class="nm">#e2e8f0</span>;
+  <span class="tp">line-height</span>: <span class="nm">1.75</span>;
+}
+
+<span class="cm">/* 标题渐变色 */</span>
+h1 {
+  <span class="tp">font-size</span>: <span class="nm">38px</span>;
+  <span class="tp">background</span>: <span class="kw">linear-gradient</span>(<span class="nm">90deg</span>, <span class="nm">#22d3ee</span>, <span class="nm">#8b5cf6</span>);
+  <span class="tp">-webkit-background-clip</span>: text;
+  <span class="tp">color</span>: transparent;
+}</code></pre>
+      </div>
+
+      <div class="code-block reveal">
+        <div class="code-head"><span>/* 2. 盒模型：内容 + 内边距 + 边框 + 外边距 */</span><button class="copy-btn">复制</button></div>
+<pre><code>.card {
+  <span class="tp">width</span>: <span class="nm">300px</span>;
+  <span class="tp">padding</span>: <span class="nm">24px</span>;        <span class="cm">/* 内边距：内容到边框 */</span>
+  <span class="tp">border</span>: <span class="nm">1px</span> solid <span class="nm">#22d3ee33</span>;
+  <span class="tp">margin</span>: <span class="nm">16px</span>;        <span class="cm">/* 外边距：卡片之间 */</span>
+  <span class="tp">border-radius</span>: <span class="nm">18px</span>;
+  <span class="tp">box-sizing</span>: border-box;
+}</code></pre>
+      </div>
+
+      <div class="code-block reveal">
+        <div class="code-head"><span>/* 3. Flex 横向布局与 Grid 网格 */</span><button class="copy-btn">复制</button></div>
+<pre><code><span class="cm">/* Flex：一行排列，两端对齐 */</span>
+.nav {
+  <span class="tp">display</span>: flex;
+  <span class="tp">justify-content</span>: space-between;
+  <span class="tp">align-items</span>: center;
+}
+
+<span class="cm">/* Grid：三列自适应网格 */</span>
+.cards {
+  <span class="tp">display</span>: grid;
+  <span class="tp">grid-template-columns</span>: <span class="kw">repeat</span>(<span class="nm">3</span>, <span class="nm">1fr</span>);
+  <span class="tp">gap</span>: <span class="nm">20px</span>;
+}
+
+<span class="cm">/* 媒体查询：窄屏改成单列 */</span>
+<span class="kw">@media</span> (max-width: <span class="nm">680px</span>) {
+  .cards { <span class="tp">grid-template-columns</span>: <span class="nm">1fr</span>; }
+}</code></pre>
+      </div>
+
+      <div class="panel reveal" style="margin-top:22px">
+        <h3>🎨 常用属性速查</h3>
+        <table class="kv-table">
+          <thead><tr><th>属性</th><th>作用</th></tr></thead>
+          <tbody>
+            <tr><td><b>color / background</b></td><td>文字颜色 / 背景色或背景图</td></tr>
+            <tr><td><b>font-size / font-weight</b></td><td>字号 / 字重（粗细）</td></tr>
+            <tr><td><b>padding / margin</b></td><td>内边距 / 外边距</td></tr>
+            <tr><td><b>border / border-radius</b></td><td>边框 / 圆角</td></tr>
+            <tr><td><b>display</b></td><td>块级、行内、flex、grid 等显示方式</td></tr>
+            <tr><td><b>box-shadow / filter</b></td><td>阴影 / 滤镜发光等效果</td></tr>
+            <tr><td><b>transition / hover</b></td><td>过渡动画 / 鼠标悬停交互</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:10px">
+    <div class="wrap">
+      <span class="eyebrow">Gains · 我的收获</span>
+      <div class="gains">
+        <div class="gain reveal"><div class="g-icon">// 01</div><h3>理解盒模型</h3><p>明白了每个元素都是一个盒子，padding、border、margin 各自控制什么空间。</p></div>
+        <div class="gain reveal"><div class="g-icon">// 02</div><h3>会做弹性与网格布局</h3><p>能用 Flex 排导航和横向卡片，用 Grid 做多列网格，页面整齐不错乱。</p></div>
+        <div class="gain reveal"><div class="g-icon">// 03</div><h3>调得出科技感</h3><p>通过深色背景、青色辉光、渐变文字和网格背景，把页面做出现代科技风格。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== 视图：无锡生活 ===== -->
+<section class="view" id="view-life">
+  <div class="wrap hero-page">
+    <span class="eyebrow">05 · LIFE IN WUXI</span>
+    <h1>在无锡的<span class="grad-text">学习与生活</span></h1>
+    <p class="lead">除了机房里的代码，这段日子也记录下了无锡的校园、街巷和美食。</p>
+  </div>
+
+  <div class="section" style="padding-top:10px">
+    <div class="wrap">
+      <span class="eyebrow">Videos · 影像记录</span>
+      <h2>培训短片与城市印象</h2>
+      <div class="video-grid" style="margin-top:24px">
+        <div class="video-card reveal">
+          <video class="video-player" src="assets/video1.mp4" controls preload="metadata"
+                 style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#0a1224">
+            你的浏览器不支持 video 标签。
+          </video>
+          <div class="video-cap">
+            <h3>实训课堂记录短片</h3>
+            <p>机房上机、老师讲解与小组练习的片段合集。</p>
+          </div>
+        </div>
+        <div class="video-card reveal">
+          <video class="video-player" src="assets/video2.mp4" controls preload="metadata"
+                 style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#0a1224">
+            你的浏览器不支持 video 标签。
+          </video>
+          <div class="video-cap">
+            <h3>无锡城市印象</h3>
+            <p>课余时间拍下的无锡街景、校园与周边风光。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:10px">
+    <div class="wrap">
+      <span class="eyebrow">Gallery · 生活相册</span>
+      <h2>这段日子的六个瞬间</h2>
+      <div class="gallery" style="margin-top:24px">
+        <figure class="gallery-item reveal">
+          <img src="assets/photo6.jpg" alt="课堂实训"
+               style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
+          <figcaption><h3>课堂实训</h3><p>跟着老师在机房练习 SQL 与 Python。</p></figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/photo6.jpg" alt="机房上机"
+               style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
+          <figcaption><h3>机房上机</h3><p>一行行调代码，页面慢慢成型的下午。</p></figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/photo7.jpg" alt="校园一角"
+               style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
+          <figcaption><h3>校园一角</h3><p>无锡技师学院的教学楼与林荫道。</p></figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/photo4.jpg" alt="无锡街景"
+               style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
+          <figcaption><h3>无锡街景</h3><p>课余走出校园，看看这座江南城市。</p></figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/photo5.jpg" alt="当地美食"
+               style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
+          <figcaption><h3>当地美食</h3><p>尝一尝无锡的味道，甜甜的、暖暖的。</p></figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/photo1.jpg" alt="师生合影"
+               style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
+          <figcaption><h3>师生合影</h3><p>和老师、同学们留下的培训纪念。</p></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div>小塔同学 · 新疆伊犁技师学院 → 江苏省无锡技师学院 · 软件技术培训纪实</div>
+    <div class="mono">SQL Server · Python · HTML · CSS / 2026</div>
+  </div>
+</footer>
+<script>
+(function(){
+  "use strict";
+
+  // 路由表：hash 路径 -> 视图元素 id
+  var routes = {
+    home: "view-home",
+    sql:  "view-sql",
+    py:   "view-py",
+    html: "view-html",
+    css:  "view-css",
+    life: "view-life"
+  };
+
+  var navLinks = document.querySelectorAll(".nav-links a");
+  var navToggle = document.getElementById("navToggle");
+  var navLinksBox = document.getElementById("navLinks");
+
+  function currentRoute(){
+    var hash = location.hash.replace(/^#\//, "");
+    return routes[hash] ? hash : "home";
+  }
+
+  function render(){
+    var route = currentRoute();
+    // 切换视图
+    Object.keys(routes).forEach(function(key){
+      var el = document.getElementById(routes[key]);
+      if(el) el.classList.toggle("active", key === route);
+    });
+    // 高亮导航
+    navLinks.forEach(function(a){
+      a.classList.toggle("active", a.getAttribute("data-route") === route);
+    });
+    // 关闭移动端菜单
+    navLinksBox.classList.remove("open");
+    // 回到顶部
+    window.scrollTo({top: 0, behavior: "auto"});
+    // 重新触发入场动画
+    observeReveals();
+  }
+
+  // 移动端菜单
+  navToggle.addEventListener("click", function(){
+    navLinksBox.classList.toggle("open");
+  });
+
+  // 入场动画观察器
+  var observer = null;
+  function observeReveals(){
+    if(observer) observer.disconnect();
+    observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add("in");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll(".reveal:not(.in)").forEach(function(el){
+      observer.observe(el);
+    });
+  }
+
+  // 代码复制按钮
+  document.addEventListener("click", function(e){
+    var btn = e.target.closest(".copy-btn");
+    if(!btn) return;
+    var pre = btn.closest(".code-block").querySelector("code");
+    var text = pre.innerText;
+    function done(){
+      var old = btn.innerText;
+      btn.innerText = "已复制 ✓";
+      setTimeout(function(){ btn.innerText = old; }, 1500);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(done);
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = text; document.body.appendChild(ta);
+      ta.select(); document.execCommand("copy"); document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  window.addEventListener("hashchange", render);
+  render();
+})();
+</script>
+</body>
+</html>
