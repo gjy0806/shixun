@@ -24,47 +24,60 @@
         <div class="name">小迪在江苏省无锡技师培训学院的培训成果daily</div>
       </div>
     </div>
-    <nav class="navlinks">
-      <a href="#home" class="on">首页</a>
-      <a href="#sql">SQL Server</a>
-      <a href="#python">Python</a>
-      <a href="#html">HTML</a>
-      <a href="#css">CSS</a>
-      <a href="#life">无锡研学</a>
-    </nav>
+    <form class="search" onsubmit="return false">
+      <input type="text" placeholder="请输入查询内容">
+      <button type="submit">搜索</button>
+    </form>
   </div>
 </header>
+
+<div class="home-video" id="homeVideo">
+  <video id="heroVideo" autoplay muted loop playsinline preload="metadata">
+    <source src="assets/videos/01.mp4" type="video/mp4" />
+  </video>
+</div>
+
+<nav class="navlinks">
+  <a href="#home" class="on">首页</a>
+  <a href="#sql">SQL Server</a>
+  <a href="#python">Python</a>
+  <a href="#html">HTML</a>
+  <a href="#css">CSS</a>
+  <a href="#life">无锡研学</a>
+  <a href="#test">软件测试</a>
+</nav>
 
 <div class="wrap">
 
 <!-- ==================== 首页 ==================== -->
 <section id="view-home" class="view on">
-  <div class="hero">
+  <div class="intro panel">
     <div class="kicker">Software Technology / 2026</div>
-    <h1>一个多月，<em>四门技术</em><br>从数据库到网页样式</h1>
+    <h1>两个月，<em>五门技术</em><br>从数据库到网页样式</h1>
     <p class="lead">
-      我是小迪，来自新疆伊犁技师学院，在江苏省无锡技师学院完成了一个多月的软件技术培训。
-      这个站点把四门课的知识点、我写过的代码，以及在无锡的研学记录，放在了一起。
+      我是小迪，来自新疆伊犁技师学院，在江苏省无锡技师学院完成了两个月的软件技术培训。
+      这个站点把五门课的知识点、我写过的代码，以及在无锡的研学记录，放在了一起。
     </p>
     <div class="chips">
       <span class="chip">🗄️ SQL Server</span>
       <span class="chip">🐍 Python</span>
       <span class="chip">🌐 HTML</span>
       <span class="chip">🎨 CSS</span>
+      <span class="chip">🧪 软件测试</span>
     </div>
     <div class="stats">
       <div class="stat"><div class="num">40+</div><div class="lab">培训天数</div></div>
-      <div class="stat"><div class="num">04</div><div class="lab">核心技术</div></div>
-      <div class="stat"><div class="num">12</div><div class="lab">研学照片</div></div>
+      <div class="stat"><div class="num">05</div><div class="lab">核心技术</div></div>
+      <div class="stat"><div class="num">21</div><div class="lab">研学照片</div></div>
       <div class="stat"><div class="num">30+</div><div class="lab">代码练习</div></div>
     </div>
   </div>
 
   <div class="sec">
-    <div class="sec-title"><span class="bar"></span><h2>四门课程</h2><span class="hint">点击进入详细讲解</span></div>
+    <div class="sec-title"><span class="bar"></span><h2>五门课程</h2><span class="hint">点击进入详细讲解</span></div>
     <div class="grid g2">
       <a class="course" href="#sql">
-        <div class="top" style="background:linear-gradient(90deg,#22d3ee,#0891b2)"></div>
+        <div class="top" style="background:linear-gradient(90deg,#eef3e8,#dde9cf)"></div>
         <div class="body">
           <div class="ico">🗄️</div>
           <h3>SQL Server 数据库</h3>
@@ -73,7 +86,7 @@
         </div>
       </a>
       <a class="course" href="#python">
-        <div class="top" style="background:linear-gradient(90deg,#fbbf24,#f59e0b)"></div>
+        <div class="top" style="background:linear-gradient(90deg,#e9eef4,#dde6ee)"></div>
         <div class="body">
           <div class="ico">🐍</div>
           <h3>Python 编程</h3>
@@ -82,7 +95,7 @@
         </div>
       </a>
       <a class="course" href="#html">
-        <div class="top" style="background:linear-gradient(90deg,#f97316,#ef4444)"></div>
+        <div class="top" style="background:linear-gradient(90deg,#f0eee8,#e6e2d6)"></div>
         <div class="body">
           <div class="ico">🌐</div>
           <h3>HTML 网页结构</h3>
@@ -91,11 +104,20 @@
         </div>
       </a>
       <a class="course" href="#css">
-        <div class="top" style="background:linear-gradient(90deg,#8b5cf6,#6366f1)"></div>
+        <div class="top" style="background:linear-gradient(90deg,#eaf0ee,#dde7e3)"></div>
         <div class="body">
           <div class="ico">🎨</div>
           <h3>CSS 页面样式</h3>
           <p>选择器、盒模型、Flex 与 Grid 布局、响应式适配，决定网页“好不好看”。</p>
+          <span class="go"><span>进入学习</span> →</span>
+        </div>
+      </a>
+      <a class="course" href="#test">
+        <div class="top" style="background:linear-gradient(90deg,#f3ecef,#e9dde4)"></div>
+        <div class="body">
+          <div class="ico">🧪</div>
+          <h3>软件测试</h3>
+          <p>功能、界面、兼容性与资源加载测试，编写测试用例、记录缺陷并跟进修复。</p>
           <span class="go"><span>进入学习</span> →</span>
         </div>
       </a>
@@ -109,6 +131,7 @@
       <div class="skill"><div class="row"><span>Python · 语法与流程控制</span><span>70%</span></div><div class="track"><div class="fill" style="width:70%"></div></div></div>
       <div class="skill"><div class="row"><span>HTML · 标签与页面结构</span><span>80%</span></div><div class="track"><div class="fill" style="width:80%"></div></div></div>
       <div class="skill"><div class="row"><span>CSS · 盒模型与布局</span><span>65%</span></div><div class="track"><div class="fill" style="width:65%"></div></div></div>
+      <div class="skill"><div class="row"><span>软件测试 · 用例与缺陷记录</span><span>60%</span></div><div class="track"><div class="fill" style="width:60%"></div></div></div>
     </div>
   </div>
 
@@ -117,13 +140,49 @@
     <div class="carousel" data-interval="2000">
       <div class="slides">
         <div class="slide ph01" aria-label="寄畅园门前合影"><div class="cap">寄畅园门前 · 班级合影</div></div>
-        <div class="slide ph06" aria-label="惠山泥人手工体验"><div class="cap">惠山泥人 · 手工体验</div></div>
-        <div class="slide ph07" aria-label="园中亭台与龙光塔"><div class="cap">园中亭台 · 远眺龙光塔</div></div>
+        <div class="slide ph06" aria-label="天下第二泉合影"><div class="cap">天下第二泉 · 泉边合影</div></div>
+        <div class="slide ph07" aria-label="惠山古镇夜景街巷"><div class="cap">惠山古镇 · 夜景街巷</div></div>
       </div>
       <button class="cbtn prev" type="button" aria-label="上一张">&#8249;</button>
       <button class="cbtn next" type="button" aria-label="下一张">&#8250;</button>
       <div class="dots"></div>
       <div class="count"><span class="now">01</span> / 03</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>照片展示</h2><span class="hint">研学照片 · 共 21 张</span></div>
+    <div class="ph-grid">
+      <div class="ph-card"><div class="ph-img"><img src="photos/01.jpg" alt="寄畅园门前合影"></div><div class="ph-body"><h3>寄畅园门前合影</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/03.jpg" alt="研学聚餐 · 餐厅餐桌"></div><div class="ph-body"><h3>研学聚餐（餐厅）</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/04.jpg" alt="池畔红枫 · 远眺龙光塔"></div><div class="ph-body"><h3>池畔红枫 · 远眺龙光塔</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/05.jpg" alt="实训交流现场"></div><div class="ph-body"><h3>实训交流现场</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/06.jpg" alt="天下第二泉"></div><div class="ph-body"><h3>天下第二泉</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/07.jpg" alt="惠山古镇夜景街巷"></div><div class="ph-body"><h3>惠山古镇夜景街巷</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/08.jpg" alt="惠山泥人手工体验"></div><div class="ph-body"><h3>惠山泥人手工体验</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/09.jpg" alt="夜游桥边留影"></div><div class="ph-body"><h3>夜游桥边留影</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/10.jpg" alt="寄畅园亭台石桥"></div><div class="ph-body"><h3>寄畅园亭台石桥</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/11.jpg" alt="中国泥人博物馆门前"></div><div class="ph-body"><h3>中国泥人博物馆门前</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/12.jpg" alt="泥人博物馆展厅"></div><div class="ph-body"><h3>泥人博物馆展厅</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/13.jpg" alt="自助小火锅聚餐"></div><div class="ph-body"><h3>自助小火锅聚餐</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/14.jpg" alt="园林池畔留影"></div><div class="ph-body"><h3>园林池畔留影</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/15.jpg" alt="园中秋叶"></div><div class="ph-body"><h3>园中秋叶</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/16.jpg" alt="机房实操辅导"></div><div class="ph-body"><h3>机房实操辅导</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/17.jpg" alt="泥人手工双人合影"></div><div class="ph-body"><h3>泥人手工双人合影</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/18.jpg" alt="惠山寺前合影"></div><div class="ph-body"><h3>惠山寺前合影</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/19.jpg" alt="寄畅园门前合影"></div><div class="ph-body"><h3>寄畅园门前合影</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/20.jpg" alt="研学留念花束"></div><div class="ph-body"><h3>研学留念花束</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/21.jpg" alt="泥人博物馆 · 大阿福"></div><div class="ph-body"><h3>泥人博物馆 · 大阿福</h3></div></div>
+      <div class="ph-card"><div class="ph-img"><img src="photos/22.jpg" alt="研学聚餐菜品"></div><div class="ph-body"><h3>研学聚餐菜品</h3></div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>视频展示</h2><span class="hint">研学视频 · 共 3 条</span></div>
+    <div class="video-grid">
+      <div class="video-card"><div class="vid"><video controls preload="metadata" playsinline src="assets/videos/02.mp4"></video></div><div class="vbody"><h3>无锡城市风光</h3></div></div>
+      <div class="video-card"><div class="vid"><video controls preload="metadata" playsinline src="assets/videos/03.mp4"></video></div><div class="vbody"><h3>古银杏与飞檐</h3></div></div>
+      <div class="video-card"><div class="vid"><video controls preload="metadata" playsinline src="assets/videos/04.mp4"></video></div><div class="vbody"><h3>银杏古巷秋色</h3></div></div>
     </div>
   </div>
 </section>
@@ -508,7 +567,7 @@ age = <span class="f">int</span>(age)
   <div class="sec">
     <div class="sec-title"><span class="bar"></span><h2>盒模型</h2><span class="hint">布局的地基</span></div>
     <div class="panel">
-      <p style="font-size:14px;color:#c4d2ea">每个元素都是一个盒子，由内到外四层：<b style="color:#22d3ee">内容 content</b> → <b style="color:#34d399">内边距 padding</b> → <b style="color:#fbbf24">边框 border</b> → <b style="color:#8b5cf6">外边距 margin</b>。</p>
+      <p style="font-size:14px;color:#374151">每个元素都是一个盒子，由内到外四层：<b style="color:#6aa848">内容 content</b> → <b style="color:#3b82c4">内边距 padding</b> → <b style="color:#d99a2b">边框 border</b> → <b style="color:#8b5cf6">外边距 margin</b>。</p>
     </div>
     <div class="code">
       <div class="head"><i class="r"></i><i class="y"></i><i class="g"></i><span>box.css</span></div>
@@ -587,32 +646,8 @@ age = <span class="f">int</span>(age)
       <div class="timeline">
         <div class="tl"><div class="when">WEEK 01 — 02</div><h4>数据库与编程入门</h4><p>SQL Server 建库建表、增删改查；Python 变量、判断、循环，每天上机练。</p></div>
         <div class="tl"><div class="when">WEEK 03 — 04</div><h4>网页实战</h4><p>HTML 搭结构、CSS 调样式，边学边做，把这个展示站从零写出来。</p></div>
-        <div class="tl"><div class="when">WEEKEND</h4><h4>惠山古镇研学</h4><p>寄畅园、天下第二泉、惠山寺一路走，还体验了惠山泥人的手工制作。</p></div>
+        <div class="tl"><div class="when">WEEKEND</div><h4>惠山古镇研学</h4><p>寄畅园、天下第二泉、惠山寺一路走，还体验了惠山泥人的手工制作。</p></div>
       </div>
-    </div>
-  </div>
-
-  <div class="sec">
-    <div class="sec-title"><span class="bar"></span><h2>照片墙</h2><span class="hint">自动轮播 · 每 2 秒切换 · 点击画面放大</span></div>
-    <div class="carousel" data-interval="2000">
-      <div class="slides">
-        <div class="slide ph01" aria-label="寄畅园门前合影"><div class="cap">寄畅园门前 · 班级合影</div></div>
-        <div class="slide ph02" aria-label="古镇街巷"><div class="cap">惠山古镇 · 街巷行走</div></div>
-        <div class="slide ph03" aria-label="寄畅园全体合影"><div class="cap">寄畅园 · 全体合影</div></div>
-        <div class="slide ph04" aria-label="池畔合影"><div class="cap">池畔红枫 · 同学合影</div></div>
-        <div class="slide ph05" aria-label="天下第二泉"><div class="cap">天下第二泉 · 合影</div></div>
-        <div class="slide ph06" aria-label="惠山泥人体验"><div class="cap">惠山泥人 · 手工体验</div></div>
-        <div class="slide ph07" aria-label="园中亭台"><div class="cap">园中亭台 · 远眺龙光塔</div></div>
-        <div class="slide ph08" aria-label="古镇秋景"><div class="cap">古镇秋景 · 结伴而行</div></div>
-        <div class="slide ph09" aria-label="园中留影"><div class="cap">园中留影</div></div>
-        <div class="slide ph10" aria-label="出行记录"><div class="cap">出行记录</div></div>
-        <div class="slide ph11" aria-label="街景"><div class="cap">无锡街景</div></div>
-        <div class="slide ph12" aria-label="惠山寺前合影"><div class="cap">惠山寺前 · 合影</div></div>
-      </div>
-      <button class="cbtn prev" type="button" aria-label="上一张">&#8249;</button>
-      <button class="cbtn next" type="button" aria-label="下一张">&#8250;</button>
-      <div class="dots"></div>
-      <div class="count"><span class="now">01</span> / 12</div>
     </div>
   </div>
 
@@ -625,8 +660,83 @@ age = <span class="f">int</span>(age)
   </div>
 </section>
 
-</div>
+<section id="view-test" class="view">
+  <div class="pagehead">
+    <div class="badge">05 / TEST</div>
+    <h1>软件测试报告</h1>
+    <p>对培训成果展示网站做的一轮功能、界面、资源加载与结构检查，共执行 13 项用例，记录缺陷 4 个。</p>
+    <div class="deco">TEST</div>
+  </div>
 
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>测试概况</h2></div>
+    <table class="tbl">
+      <tr><th>项目</th><th>内容</th></tr>
+      <tr><td>测试对象</td><td>培训成果展示网站（首页、SQL Server、Python、HTML、CSS、无锡研学五个视图）</td></tr>
+      <tr><td>访问地址</td><td>http://localhost（本地 nginx 服务器）</td></tr>
+      <tr><td>测试时间</td><td>2026年12月3日</td></tr>
+      <tr><td>测试人员</td><td>小迪</td></tr>
+      <tr><td>测试环境</td><td>Windows 10；nginx 1.9.2（监听 80 端口）；Chrome / Edge 浏览器</td></tr>
+      <tr><td>测试方法</td><td>功能测试、界面测试、资源加载测试、HTML 结构静态检查、响应时间测量</td></tr>
+    </table>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>测试用例与执行结果</h2></div>
+    <table class="tbl">
+      <tr><th>编号</th><th>测试项</th><th>预期结果</th><th>实际结果</th><th>结论</th></tr>
+      <tr><td>TC-01</td><td>首页访问</td><td>返回 200，显示首页</td><td>200，页面正常显示</td><td>通过</td></tr>
+      <tr><td>TC-02</td><td>样式表加载</td><td>请求 /style.css，样式生效</td><td>200，样式生效</td><td>通过</td></tr>
+      <tr><td>TC-03</td><td>导航跳转</td><td>六个页面均可切换</td><td>6 个锚点全部指向存在的视图区块</td><td>通过</td></tr>
+      <tr><td>TC-04</td><td>首页轮播</td><td>每 2 秒自动切换，可手动切换</td><td>3 张照片轮播，左右按钮与圆点正常</td><td>通过</td></tr>
+      <tr><td>TC-05</td><td>照片墙轮播</td><td>12 张照片轮播，计数显示正确</td><td>12 张轮播，计数 01/12 正确</td><td>通过</td></tr>
+      <tr><td>TC-06</td><td>图片资源</td><td>01.jpg 至 12.jpg 全部返回 200</td><td>12 张全部 200，合计 4.23 MB</td><td>通过</td></tr>
+      <tr><td>TC-07</td><td>图片放大</td><td>点击轮播画面弹出灯箱大图</td><td>灯箱脚本与图片绑定完整</td><td>通过</td></tr>
+      <tr><td>TC-08</td><td>视频播放</td><td>视频可正常播放</td><td>播放器显示，但视频文件返回 404</td><td>不通过</td></tr>
+      <tr><td>TC-09</td><td>页面结构</td><td>开始标签与结束标签一一对应</td><td>修复前 4 处错误，修复后 0 处</td><td>修复后通过</td></tr>
+      <tr><td>TC-10</td><td>编码与标题</td><td>UTF-8 编码，标题与网站名一致</td><td>均正确</td><td>通过</td></tr>
+      <tr><td>TC-11</td><td>移动端适配</td><td>窄屏下排版不错乱</td><td>样式表含 5 组媒体查询断点</td><td>通过</td></tr>
+      <tr><td>TC-12</td><td>错误页面</td><td>访问不存在地址给出明确提示</td><td>返回服务器默认 404 页面</td><td>通过（建议优化）</td></tr>
+      <tr><td>TC-13</td><td>响应速度</td><td>本地访问响应迅速</td><td>首页、样式、图片均在 1 毫秒左右</td><td>通过</td></tr>
+    </table>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>缺陷清单</h2></div>
+    <table class="tbl">
+      <tr><th>编号</th><th>缺陷描述</th><th>严重程度</th><th>状态</th><th>处理说明</th></tr>
+      <tr><td>DF-01</td><td>研学页时间线第三项中，开始标签 div 被结束标签 h4 错误闭合，导致 h4 未闭合、时间线版式异常</td><td>中</td><td>已修复</td><td>改为 &lt;/div&gt;，修复后结构检查 0 错误</td></tr>
+      <tr><td>DF-02</td><td>研学视频区标题的 h2 标签被 span 结束标签错误闭合，标题样式不生效</td><td>低</td><td>已修复</td><td>改为 &lt;/h2&gt;，标题恢复正常</td></tr>
+      <tr><td>DF-03</td><td>视频文件 assets/videos/01.mp4 不存在，请求返回 404，视频区无法播放</td><td>中</td><td>待处理</td><td>把拍摄的视频改名为 01.mp4 放入目录后复测</td></tr>
+      <tr><td>DF-04</td><td>访问不存在的页面时显示服务器默认 404 页面，没有中文提示</td><td>轻微</td><td>建议优化</td><td>可增加自定义 404 页面，提示返回首页</td></tr>
+    </table>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>测试结论</h2></div>
+    <div class="note tip">
+      本次共执行 13 项测试，其中 12 项通过、1 项因素材缺失未通过；共发现缺陷 4 个，已修复 2 个，遗留 1 个待补素材，1 个为优化建议。
+      网站的页面结构、导航跳转、照片轮播与图片加载均正常，本地 nginx 服务器可稳定提供服务，页面在本地打开响应迅速，具备演示和提交的条件。
+    </div>
+    <div class="note">
+      遗留问题集中在视频部分：页面已预留视频播放区，只要把视频文件放入指定目录即可正常播放，建议补齐后做一次回归测试。
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-title"><span class="bar"></span><h2>后续建议</h2></div>
+    <ul class="list">
+      <li>在网站根目录增加自定义 404 页面，访问错误地址时给出中文提示并引导返回首页。</li>
+      <li>给轮播图片适当压缩体积，当前 12 张照片共 4.23 MB，压缩后可提升手机端加载速度。</li>
+      <li>每次修改页面后，按本次用例表做一遍简单回归，重点检查导航、轮播与图片路径。</li>
+    </ul>
+    <div class="chips">
+      <a class="chip" href="../软件测试报告.docx" target="_blank" rel="noopener">打开 Word 版报告</a>
+    </div>
+  </div>
+</section>
+
+</div>
 <footer>
   <span>© 2026 小迪在江苏省无锡技师培训学院的培训成果daily</span>
   <span class="r">SQL SERVER / PYTHON / HTML / CSS</span>
@@ -643,7 +753,7 @@ age = <span class="f">int</span>(age)
 
 <script>
 /* ============ 路由 ============ */
-var views = ['home', 'sql', 'python', 'html', 'css', 'life'];
+var views = ['home', 'sql', 'python', 'html', 'css', 'life', 'test'];
 
 function showView() {
   var hash = location.hash.replace('#', '') || 'home';
@@ -658,12 +768,25 @@ function showView() {
     a.classList.toggle('on', a.getAttribute('href') === '#' + hash);
   });
 
+  var vbox = document.getElementById('homeVideo');
+  if (vbox) vbox.style.display = hash === 'home' ? 'block' : 'none';
+
   window.scrollTo(0, 0);
   revealInit();
 }
 
 window.addEventListener('hashchange', showView);
 showView();
+
+/* 首页顶部视频：静音自动播放、循环 */
+(function () {
+  var v = document.getElementById('heroVideo');
+  if (!v) return;
+  v.muted = true;
+  v.loop = true;
+  var p = v.play();
+  if (p && p.catch) p.catch(function () {});
+})();
 
 /* ============ 滚动入场 ============ */
 var io = null;
@@ -680,10 +803,14 @@ if ('IntersectionObserver' in window) {
 
 function revealInit() {
   if (!io) return;
-  var nodes = document.querySelectorAll('.view.on .sec, .view.on .hero, .view.on .pagehead');
+  var nodes = document.querySelectorAll('.view.on .sec, .view.on .intro, .view.on .pagehead');
   nodes.forEach(function (n) {
-    if (!n.classList.contains('fade')) {
-      n.classList.add('fade');
+    if (!n.classList.contains('fade')) n.classList.add('fade');
+    var r = n.getBoundingClientRect();
+    if (r.top < window.innerHeight && r.bottom > 0) {
+      n.classList.add('in');
+      io.unobserve(n);
+    } else {
       io.observe(n);
     }
   });
@@ -849,7 +976,7 @@ document.addEventListener('keydown', function (e) {
       if (d2 < 90000 && d2 > 4) { d = Math.sqrt(d2); p.x += dx / d * 0.7; p.y += dy / d * 0.7; }
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.r, 0, 6.2832);
-      ctx.fillStyle = i % 3 === 0 ? 'rgba(188,150,255,.78)' : 'rgba(120,225,255,.75)';
+      ctx.fillStyle = i % 3 === 0 ? 'rgba(244,143,177,.8)' : 'rgba(236,107,150,.7)';
       ctx.fill();
     }
     for (i = 0; i < pts.length; i++) {
@@ -858,14 +985,14 @@ document.addEventListener('keydown', function (e) {
         b = pts[j];
         ax = a.x - b.x; ay = a.y - b.y; dd = ax * ax + ay * ay;
         if (dd < LINK2) {
-          ctx.strokeStyle = 'rgba(90,180,255,' + ((1 - dd / LINK2) * 0.35).toFixed(3) + ')';
+          ctx.strokeStyle = 'rgba(201,160,220,' + ((1 - dd / LINK2) * 0.35).toFixed(3) + ')';
           ctx.lineWidth = 1;
           ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
         }
       }
       mx = a.x - mouse.x; my = a.y - mouse.y; md = mx * mx + my * my;
       if (md < 90000) {
-        ctx.strokeStyle = 'rgba(150,240,255,' + ((1 - md / 90000) * 0.5).toFixed(3) + ')';
+        ctx.strokeStyle = 'rgba(244,143,177,' + ((1 - md / 90000) * 0.5).toFixed(3) + ')';
         ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
       }
     }
@@ -918,7 +1045,7 @@ document.addEventListener('keydown', function (e) {
       requestAnimationFrame(step);
     });
   }
-  var hero = document.querySelector('.hero');
+  var hero = document.querySelector('.intro');
   if (hero && 'IntersectionObserver' in window) {
     new IntersectionObserver(function (en) {
       if (en[0].isIntersecting) countUp();
