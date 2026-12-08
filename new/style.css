@@ -273,28 +273,28 @@ footer .r { opacity: .7; margin-left: 10px; }
 }
 
 /* ================= 已有照片映射 ================= */
-.ph01 { background-image: url("photos/01.jpg"); }
-.ph02 { background-image: url("photos/02.jpg"); }
-.ph03 { background-image: url("photos/03.jpg"); }
-.ph04 { background-image: url("photos/04.jpg"); }
-.ph05 { background-image: url("photos/05.jpg"); }
-.ph06 { background-image: url("photos/06.jpg"); }
-.ph07 { background-image: url("photos/07.jpg"); }
-.ph08 { background-image: url("photos/08.jpg"); }
-.ph09 { background-image: url("photos/09.jpg"); }
-.ph10 { background-image: url("photos/10.jpg"); }
-.ph11 { background-image: url("photos/11.jpg"); }
-.ph12 { background-image: url("photos/12.jpg"); }
-.ph13 { background-image: url("photos/13.jpg"); }
-.ph14 { background-image: url("photos/14.jpg"); }
-.ph15 { background-image: url("photos/15.jpg"); }
-.ph16 { background-image: url("photos/16.jpg"); }
-.ph17 { background-image: url("photos/17.jpg"); }
-.ph18 { background-image: url("photos/18.jpg"); }
-.ph19 { background-image: url("photos/19.jpg"); }
-.ph20 { background-image: url("photos/20.jpg"); }
-.ph21 { background-image: url("photos/21.jpg"); }
-.ph22 { background-image: url("photos/22.jpg"); }
+.ph01 { background-image: url("photos/01.webp"); }
+.ph02 { background-image: url("photos/02.webp"); }
+.ph03 { background-image: url("photos/03.webp"); }
+.ph04 { background-image: url("photos/04.webp"); }
+.ph05 { background-image: url("photos/05.webp"); }
+.ph06 { background-image: url("photos/06.webp"); }
+.ph07 { background-image: url("photos/07.webp"); }
+.ph08 { background-image: url("photos/08.webp"); }
+.ph09 { background-image: url("photos/09.webp"); }
+.ph10 { background-image: url("photos/10.webp"); }
+.ph11 { background-image: url("photos/11.webp"); }
+.ph12 { background-image: url("photos/12.webp"); }
+.ph13 { background-image: url("photos/13.webp"); }
+.ph14 { background-image: url("photos/14.webp"); }
+.ph15 { background-image: url("photos/15.webp"); }
+.ph16 { background-image: url("photos/16.webp"); }
+.ph17 { background-image: url("photos/17.webp"); }
+.ph18 { background-image: url("photos/18.webp"); }
+.ph19 { background-image: url("photos/19.webp"); }
+.ph20 { background-image: url("photos/20.webp"); }
+.ph21 { background-image: url("photos/21.webp"); }
+.ph22 { background-image: url("photos/22.webp"); }
 
 /* ================= 响应式 ================= */
 @media (max-width: 820px) {
